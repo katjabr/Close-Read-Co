@@ -1,18 +1,18 @@
-/* Close Read & Co brand tokens — approved palette v3.
-   Source of truth: memory/project-closereadco.md. Keep in sync with tokens.json. */
+/* Close Read & Co — approved brand tokens 12/06/2026.
+   ONLY these fonts and colors. No previous palette versions. */
 
-@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Work+Sans:wght@400;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400;1,600&family=Work+Sans:wght@400;600;700&display=swap");
 
 :root {
-  /* Colors */
+  /* Colors — approved 12/06/2026 */
   --paper: #FDFAF6;        /* page background */
   --white: #FFFFFF;        /* cards, answer boxes */
-  --ink: #262525;          /* body text, all headings */
-  --terracotta: #B5573F;   /* primary accent: buttons, tags, links, label text */
+  --ink: #262525;          /* all text */
+  --terracotta: #B5573F;   /* primary accent: buttons, tags, italic emphasis */
   --sage: #56654F;         /* secondary accent: bands, grade pills */
-  --warm-gray: #DDDCD4;    /* borders, hairlines — never text */
+  --warm-gray: #DDDCD4;    /* borders, dividers — never text */
 
-  /* Fonts */
+  /* Fonts — Fraunces (display) + Work Sans (body). No others. */
   --font-display: "Fraunces", Georgia, serif;
   --font-body: "Work Sans", Arial, sans-serif;
 
