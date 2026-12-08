@@ -7,7 +7,6 @@
   <meta name="description" content="Done-for-you writing programs for middle and high school teachers. Built around your students. Launching 2027.">
   <link rel="icon" type="image/svg+xml" href="brand/logos/C-favicon-32.svg">
   <style>
-    /* ---- Fonts (self-hosted) ---- */
     @font-face {
       font-family: 'Fraunces';
       font-style: italic;
@@ -103,7 +102,6 @@
       min-height: 100vh;
     }
 
-    /* ---- Header ---- */
     header {
       border-bottom: 1px solid var(--warm-gray);
       padding: 20px 32px;
@@ -123,7 +121,6 @@
     }
 
     .wordmark svg { flex-shrink: 0; }
-
     .wordmark span { color: var(--terracotta); }
 
     nav a {
@@ -138,7 +135,6 @@
 
     nav a:hover { opacity: 1; color: var(--terracotta); }
 
-    /* ---- Hero ---- */
     .hero {
       max-width: 800px;
       margin: 88px auto 72px;
@@ -164,10 +160,7 @@
       max-width: 660px;
     }
 
-    .hero h1 em {
-      font-style: normal;
-      color: var(--terracotta);
-    }
+    .hero h1 em { font-style: normal; color: var(--terracotta); }
 
     .hero p {
       font: 400 19px/30px var(--font-body);
@@ -208,14 +201,12 @@
 
     .btn-secondary:hover { opacity: 1; }
 
-    /* ---- Divider ---- */
     .divider {
       border: none;
       border-top: 1px solid var(--warm-gray);
       margin: 0 32px;
     }
 
-    /* ---- Section ---- */
     .section {
       max-width: 800px;
       margin: 72px auto;
@@ -237,10 +228,7 @@
       max-width: 560px;
     }
 
-    .section h2 em {
-      font-style: normal;
-      color: var(--terracotta);
-    }
+    .section h2 em { font-style: normal; color: var(--terracotta); }
 
     .section p {
       font: 400 16px/26px var(--font-body);
@@ -250,7 +238,6 @@
       margin-bottom: 14px;
     }
 
-    /* ---- Cards ---- */
     .card-row {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -285,7 +272,6 @@
       margin: 0;
     }
 
-    /* ---- Sage band ---- */
     .band {
       background: var(--sage);
       color: var(--white);
@@ -301,7 +287,6 @@
       opacity: 0.95;
     }
 
-    /* ---- Notify ---- */
     .notify {
       max-width: 560px;
       margin: 72px auto;
@@ -315,12 +300,9 @@
       margin-bottom: 12px;
     }
 
-    .notify h2 em {
-      font-style: normal;
-      color: var(--terracotta);
-    }
+    .notify h2 em { font-style: normal; color: var(--terracotta); }
 
-    .notify p {
+    .notify > p {
       font: 400 16px/26px var(--font-body);
       color: var(--ink);
       opacity: 0.6;
@@ -360,7 +342,22 @@
 
     .notify button:hover { background: var(--sage); }
 
-    /* ---- Footer ---- */
+    .notify-success {
+      display: none;
+    }
+
+    .notify-success p {
+      font: 400 22px/32px var(--font-display);
+      color: var(--sage);
+      margin-bottom: 8px;
+    }
+
+    .notify-success small {
+      font: 400 14px/22px var(--font-body);
+      color: var(--ink);
+      opacity: 0.5;
+    }
+
     footer {
       border-top: 1px solid var(--warm-gray);
       padding: 28px 32px;
@@ -407,7 +404,7 @@
       <p>Done-for-you writing programs that meet your students where they are. Customized to your grade level, your standards, your classroom.</p>
       <div class="cta-group">
         <a class="btn-primary" href="#notify">Get launch updates</a>
-        <a class="btn-secondary" href="#what">See what's coming &rarr;</a>
+        <a class="btn-secondary" href="#what">See what’s coming &rarr;</a>
       </div>
     </section>
 
@@ -445,10 +442,20 @@
     <section class="notify" id="notify">
       <h2>Launching <em>March 2027.</em></h2>
       <p>Be the first to know when the Writing Box is ready. One email when the doors open.</p>
-      <form action="https://app.kit.com/forms/10299411/subscriptions" method="post" target="_blank">
-        <input type="email" name="email_address" placeholder="Your email address" required>
-        <button type="submit">Notify me</button>
-      </form>
+
+      <div id="notify-form-wrap">
+        <form action="https://app.kit.com/forms/10299411/subscriptions" method="post" target="kit-frame" id="notify-form">
+          <input type="email" name="email_address" placeholder="Your email address" required>
+          <button type="submit">Notify me</button>
+        </form>
+      </div>
+
+      <div class="notify-success" id="notify-success">
+        <p>You’re on the list.</p>
+        <small>We’ll see you at launch.</small>
+      </div>
+
+      <iframe name="kit-frame" style="display:none" aria-hidden="true" tabindex="-1"></iframe>
     </section>
   </main>
 
@@ -456,6 +463,16 @@
     <p>&copy; 2026 Close Read &amp; Co</p>
     <a href="mailto:hello@closereadco.com">hello@closereadco.com</a>
   </footer>
+
+  <script>
+    document.getElementById('notify-form').addEventListener('submit', function () {
+      setTimeout(function () {
+        document.getElementById('notify-form-wrap').style.display = 'none';
+        var success = document.getElementById('notify-success');
+        success.style.display = 'block';
+      }, 400);
+    });
+  </script>
 
 </body>
 </html>
