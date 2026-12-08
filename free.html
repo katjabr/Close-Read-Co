@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Resources for Writing Teachers — Close Read &amp; Co</title>
+  <meta name="description" content="Free classroom-ready writing resources for grades 6-12. No sign-up required. Print and use today.">
+  <link rel="icon" type="image/svg+xml" href="/brand/logos/C-favicon-32.svg">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FKT80KP9FQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FKT80KP9FQ');
+  </script>
+  <style>
+    @font-face {
+      font-family: 'Fraunces';
+      font-style: normal;
+      font-weight: 400 600;
+      font-display: swap;
+      src: url(/brand/fonts/fraunces-normal-latin.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'Work Sans';
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: swap;
+      src: url(/brand/fonts/work-sans-latin.woff2) format('woff2');
+    }
+
+    :root {
+      --paper: #FDFAF6;
+      --white: #FFFFFF;
+      --ink: #262525;
+      --terracotta: #B5573F;
+      --sage: #56654F;
+      --warm-gray: #DDDCD4;
+      --font-display: "Fraunces", Georgia, serif;
+      --font-body: "Work Sans", Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font: 400 16px/26px var(--font-body);
+      min-height: 100vh;
+    }
+
+    header {
+      border-bottom: 1px solid var(--warm-gray);
+      padding: 20px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .wordmark {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font: 600 22px/1 var(--font-display);
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .wordmark svg { flex-shrink: 0; }
+    .wordmark span { color: var(--terracotta); }
+
+    nav a {
+      font: 600 13px/1 var(--font-body);
+      color: var(--ink);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-left: 28px;
+      opacity: 0.6;
+    }
+
+    nav a:hover { opacity: 1; color: var(--terracotta); }
+    nav a.active { opacity: 1; color: var(--terracotta); }
+
+    .hero {
+      max-width: 680px;
+      margin: 72px auto 56px;
+      padding: 0 32px;
+    }
+
+    .section-label {
+      font: 700 11px/1 var(--font-body);
+      color: var(--terracotta);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font: 400 42px/50px var(--font-display);
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font: 400 18px/30px var(--font-body);
+      color: var(--ink);
+      opacity: 0.65;
+      max-width: 520px;
+    }
+
+    .resource-grid {
+      max-width: 680px;
+      margin: 0 auto 72px;
+      padding: 0 32px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .resource-card {
+      background: var(--white);
+      border: 1px solid var(--warm-gray);
+      border-radius: 8px;
+      padding: 28px 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .resource-card .card-preview {
+      background: var(--paper);
+      border: 1px solid var(--warm-gray);
+      border-radius: 4px;
+      height: 120px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mini-bingo {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 2px;
+      width: 110px;
+    }
+
+    .mini-bingo .col-head {
+      font: 700 9px/1 var(--font-display);
+      text-align: center;
+      padding: 2px 0;
+    }
+
+    .mini-bingo .col-head:nth-child(odd)  { color: var(--terracotta); }
+    .mini-bingo .col-head:nth-child(even) { color: var(--sage); }
+
+    .mini-bingo .cell {
+      background: var(--white);
+      border: 1px solid var(--warm-gray);
+      height: 14px;
+      border-radius: 1px;
+    }
+
+    .mini-bingo .cell.free { background: var(--warm-gray); }
+
+    .card-tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      font: 700 10px/1 var(--font-body);
+      color: var(--sage);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: rgba(86, 101, 79, 0.1);
+      padding: 4px 8px;
+      border-radius: 999px;
+    }
+
+    .resource-card h2 {
+      font: 400 22px/28px var(--font-display);
+      color: var(--ink);
+    }
+
+    .resource-card p {
+      font: 400 14px/22px var(--font-body);
+      color: var(--ink);
+      opacity: 0.65;
+    }
+
+    .btn-resource {
+      display: inline-block;
+      background: var(--terracotta);
+      color: var(--white);
+      font: 600 14px/1 var(--font-body);
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 6px;
+      margin-top: 4px;
+      align-self: flex-start;
+      transition: background 0.15s;
+    }
+
+    .btn-resource:hover { background: var(--sage); }
+
+    .resource-card.coming {
+      opacity: 0.45;
+      pointer-events: none;
+    }
+
+    .resource-card.coming .card-preview { background: var(--warm-gray); }
+
+    .coming-label {
+      font: 700 11px/1 var(--font-body);
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      opacity: 0.5;
+      margin-top: auto;
+    }
+
+    .notify-strip {
+      background: var(--sage);
+      padding: 48px 32px;
+      text-align: center;
+    }
+
+    .notify-strip h2 {
+      font: 400 28px/36px var(--font-display);
+      color: var(--white);
+      margin-bottom: 10px;
+    }
+
+    .notify-strip p {
+      font: 400 15px/24px var(--font-body);
+      color: var(--white);
+      opacity: 0.8;
+      margin-bottom: 24px;
+    }
+
+    .notify-strip form {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 440px;
+      margin: 0 auto;
+    }
+
+    .notify-strip input[type="email"] {
+      flex: 1 1 200px;
+      padding: 11px 16px;
+      border: none;
+      border-radius: 6px;
+      font: 400 14px/1 var(--font-body);
+      color: var(--ink);
+      background: var(--white);
+      outline: none;
+    }
+
+    .notify-strip button {
+      background: var(--terracotta);
+      color: var(--white);
+      font: 600 14px/1 var(--font-body);
+      border: none;
+      padding: 11px 22px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    .notify-strip button:hover { background: #9a4834; }
+
+    .notify-success { display: none; color: var(--white); font: 400 20px/1 var(--font-display); }
+
+    footer {
+      border-top: 1px solid var(--warm-gray);
+      padding: 28px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    footer p, footer a {
+      font: 400 13px/1 var(--font-body);
+      color: var(--ink);
+      opacity: 0.45;
+      text-decoration: none;
+    }
+
+    footer a:hover { opacity: 0.9; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 32px; line-height: 40px; }
+      header { flex-direction: column; align-items: flex-start; gap: 12px; }
+      footer { flex-direction: column; align-items: flex-start; }
+      nav a { margin-left: 0; margin-right: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a class="wordmark" href="/">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M0.64 16.32C0.64 12.79 3.34 10.21 7.04 10.21C10.74 10.21 13.44 12.79 13.44 16.32C13.44 19.7 10.57 22.43 7.04 22.43C3.51 22.43 0.64 19.7 0.64 16.32ZM18.56 16.32C18.56 12.79 21.26 10.21 24.96 10.21C28.66 10.21 31.36 12.79 31.36 16.32C31.36 19.7 28.49 22.43 24.96 22.43C21.43 22.43 18.56 19.7 18.56 16.32Z" fill="none" stroke="#262525" stroke-width="1.98"/><path d="M12.41 12.99C13.99 10.19 18.01 10.19 19.59 12.99" fill="none" stroke="#262525" stroke-width="1.98" stroke-linecap="round"/><path d="M1.39 13.39h-2.18M30.61 13.39h2.18" fill="none" stroke="#262525" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Close Read <span>&amp;</span> Co
+    </a>
+    <nav>
+      <a href="/#what">What we build</a>
+      <a href="/free.html" class="active">Free resources</a>
+      <a href="/#blog">Blog</a>
+      <a href="/about.html">About</a>
+      <a href="/#notify">Get notified</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <p class="section-label">Free for your classroom</p>
+      <h1>Take it. Use it today.</h1>
+      <p>No sign-up required. Everything here is free and ready to print. More resources coming as we build toward launch.</p>
+    </div>
+
+    <div class="resource-grid">
+
+      <div class="resource-card">
+        <div class="card-preview">
+          <div class="mini-bingo">
+            <div class="col-head">B</div>
+            <div class="col-head">I</div>
+            <div class="col-head">N</div>
+            <div class="col-head">G</div>
+            <div class="col-head">O</div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell free"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+          </div>
+        </div>
+        <div class="card-tags">
+          <span class="tag">Writing</span>
+          <span class="tag">Grades 6&ndash;12</span>
+          <span class="tag">Print &amp; go</span>
+        </div>
+        <h2>Writing Skills Bingo</h2>
+        <p>25 writing tasks students complete as they draft and revise. Hooks, claims, evidence, commentary, transitions, peer review. Works with any writing type or unit.</p>
+        <a class="btn-resource" href="/resources/writing-bingo.html" target="_blank">Print it free &rarr;</a>
+      </div>
+
+      <div class="resource-card coming" aria-hidden="true">
+        <div class="card-preview"></div>
+        <div class="card-tags"><span class="tag">Coming soon</span></div>
+        <h2>More coming</h2>
+        <p>Get notified when the next free resource drops.</p>
+        <span class="coming-label">Before launch</span>
+      </div>
+
+    </div>
+  </main>
+
+  <div class="notify-strip">
+    <h2>More resources on the way.</h2>
+    <p>Get notified when the next free resource drops. One email, no fluff.</p>
+    <div id="strip-form-wrap">
+      <form action="https://app.kit.com/forms/10299411/subscriptions" method="post" target="kit-frame-free" id="strip-form">
+        <input type="email" name="email_address" placeholder="Your email address" required>
+        <button type="submit">Notify me</button>
+      </form>
+    </div>
+    <div class="notify-success" id="strip-success">You&rsquo;re on the list.</div>
+    <iframe name="kit-frame-free" style="display:none" aria-hidden="true" tabindex="-1"></iframe>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Close Read &amp; Co</p>
+    <a href="mailto:hello@closereadco.com">hello@closereadco.com</a>
+  </footer>
+
+  <script>
+    document.getElementById('strip-form').addEventListener('submit', function () {
+      setTimeout(function () {
+        document.getElementById('strip-form-wrap').style.display = 'none';
+        document.getElementById('strip-success').style.display = 'block';
+      }, 400);
+    });
+  </script>
+
+</body>
+</html>
