@@ -294,6 +294,45 @@
       opacity: 0.95;
     }
 
+    .post-list { margin-top: 32px; }
+
+    .post-teaser {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--warm-gray);
+    }
+
+    .post-teaser:first-child { border-top: 1px solid var(--warm-gray); }
+
+    .post-date {
+      display: block;
+      font: 400 12px/1 var(--font-body);
+      color: var(--ink);
+      opacity: 0.45;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+
+    .post-teaser h3 {
+      font: 400 22px/30px var(--font-display);
+      margin-bottom: 10px;
+    }
+
+    .post-teaser h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .post-teaser h3 a:hover { color: var(--terracotta); }
+
+    .post-teaser p {
+      font: 400 15px/24px var(--font-body);
+      color: var(--ink);
+      opacity: 0.6;
+      max-width: 540px;
+      margin: 0;
+    }
+
     .notify {
       max-width: 560px;
       margin: 72px auto;
@@ -398,6 +437,7 @@
     </a>
     <nav>
       <a href="#what">What we build</a>
+      <a href="#blog">Blog</a>
       <a href="#notify">Get notified</a>
     </nav>
   </header>
@@ -443,6 +483,20 @@
     <div class="band">
       <p>Writing instruction should feel like teaching, not assembling.</p>
     </div>
+
+    <hr class="divider">
+
+    <section class="section" id="blog">
+      <p class="section-label">From the blog</p>
+      <h2>For teachers in the trenches</h2>
+      <div class="post-list">
+        <article class="post-teaser">
+          <time class="post-date" datetime="2026-12-07">December 7, 2026</time>
+          <h3><a href="/posts/2026-12-07-your-students-can-write.html">Your students can write. They just haven&rsquo;t been taught how.</a></h3>
+          <p>The student who turned in the AI essay probably could not have written a strong one on their own. Not because they do not care. Because nobody has shown them exactly how writing is built.</p>
+        </article>
+      </div>
+    </section>
 
     <section class="notify" id="notify">
       <h2>Launching <em>March 2027.</em></h2>

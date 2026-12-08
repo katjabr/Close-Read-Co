@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your students can write. They just haven’t been taught how. — Close Read &amp; Co</title>
+  <meta name="description" content="The student who turned in the AI essay probably could not have written a strong one on their own. Not because they do not care. Because nobody has shown them how.">
+  <link rel="icon" type="image/svg+xml" href="/brand/logos/C-favicon-32.svg">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FKT80KP9FQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FKT80KP9FQ');
+  </script>
+  <style>
+    @font-face {
+      font-family: 'Fraunces';
+      font-style: italic;
+      font-weight: 400 600;
+      font-display: swap;
+      src: url(/brand/fonts/fraunces-italic-latin.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'Fraunces';
+      font-style: normal;
+      font-weight: 400 600;
+      font-display: swap;
+      src: url(/brand/fonts/fraunces-normal-latin.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'Work Sans';
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: swap;
+      src: url(/brand/fonts/work-sans-latin.woff2) format('woff2');
+    }
+
+    :root {
+      --paper: #FDFAF6;
+      --white: #FFFFFF;
+      --ink: #262525;
+      --terracotta: #B5573F;
+      --sage: #56654F;
+      --warm-gray: #DDDCD4;
+      --font-display: "Fraunces", Georgia, serif;
+      --font-body: "Work Sans", Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font: 400 16px/26px var(--font-body);
+      min-height: 100vh;
+    }
+
+    header {
+      border-bottom: 1px solid var(--warm-gray);
+      padding: 20px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .wordmark {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font: 600 22px/1 var(--font-display);
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .wordmark svg { flex-shrink: 0; }
+    .wordmark span { color: var(--terracotta); }
+
+    nav a {
+      font: 600 13px/1 var(--font-body);
+      color: var(--ink);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-left: 28px;
+      opacity: 0.6;
+    }
+
+    nav a:hover { opacity: 1; color: var(--terracotta); }
+
+    .post-wrap {
+      max-width: 680px;
+      margin: 72px auto 96px;
+      padding: 0 32px;
+    }
+
+    .back-link {
+      display: inline-block;
+      font: 600 13px/1 var(--font-body);
+      color: var(--ink);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      opacity: 0.45;
+      margin-bottom: 48px;
+    }
+
+    .back-link:hover { opacity: 1; color: var(--terracotta); }
+
+    .post-meta {
+      font: 400 13px/1 var(--font-body);
+      color: var(--ink);
+      opacity: 0.45;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 20px;
+    }
+
+    .post-title {
+      font: 400 42px/50px var(--font-display);
+      color: var(--ink);
+      margin-bottom: 48px;
+      max-width: 580px;
+    }
+
+    .post-body p {
+      font: 400 18px/30px var(--font-body);
+      color: var(--ink);
+      margin-bottom: 24px;
+    }
+
+    .post-body p:last-child { margin-bottom: 0; }
+
+    .post-sig {
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--warm-gray);
+    }
+
+    .post-sig p {
+      font: 400 16px/26px var(--font-body) !important;
+      color: var(--ink);
+      opacity: 0.6;
+      margin-bottom: 0 !important;
+    }
+
+    .post-cta {
+      margin-top: 56px;
+      padding: 36px;
+      background: var(--white);
+      border: 1px solid var(--warm-gray);
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .post-cta p {
+      font: 400 18px/28px var(--font-display);
+      color: var(--ink);
+      margin-bottom: 20px !important;
+    }
+
+    .btn-primary {
+      background: var(--terracotta);
+      color: var(--white);
+      font: 600 15px/1 var(--font-body);
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 6px;
+      display: inline-block;
+      transition: background 0.15s;
+    }
+
+    .btn-primary:hover { background: var(--sage); }
+
+    footer {
+      border-top: 1px solid var(--warm-gray);
+      padding: 28px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    footer p, footer a {
+      font: 400 13px/1 var(--font-body);
+      color: var(--ink);
+      opacity: 0.45;
+      text-decoration: none;
+    }
+
+    footer a:hover { opacity: 0.9; }
+
+    @media (max-width: 600px) {
+      .post-title { font-size: 30px; line-height: 38px; }
+      header { flex-direction: column; align-items: flex-start; gap: 12px; }
+      footer { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a class="wordmark" href="/">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M0.64 16.32C0.64 12.79 3.34 10.21 7.04 10.21C10.74 10.21 13.44 12.79 13.44 16.32C13.44 19.7 10.57 22.43 7.04 22.43C3.51 22.43 0.64 19.7 0.64 16.32ZM18.56 16.32C18.56 12.79 21.26 10.21 24.96 10.21C28.66 10.21 31.36 12.79 31.36 16.32C31.36 19.7 28.49 22.43 24.96 22.43C21.43 22.43 18.56 19.7 18.56 16.32Z" fill="none" stroke="#262525" stroke-width="1.98"/><path d="M12.41 12.99C13.99 10.19 18.01 10.19 19.59 12.99" fill="none" stroke="#262525" stroke-width="1.98" stroke-linecap="round"/><path d="M1.39 13.39h-2.18M30.61 13.39h2.18" fill="none" stroke="#262525" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Close Read <span>&amp;</span> Co
+    </a>
+    <nav>
+      <a href="/#what">What we build</a>
+      <a href="/#notify">Get notified</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="post-wrap">
+      <a class="back-link" href="/">&larr; Home</a>
+
+      <p class="post-meta">December 7, 2026</p>
+      <h1 class="post-title">Your students can write. They just haven&rsquo;t been taught how.</h1>
+
+      <div class="post-body">
+        <p>December means two things: a stack of essays and a countdown to break.</p>
+
+        <p>You are somewhere in that stack right now. Some of them are good. Some of them are fine. And some of them are suspiciously fluent, with a thesis that sounds like a LinkedIn post and a conclusion that wraps up with &ldquo;In conclusion, it is clear that.&rdquo;</p>
+
+        <p>Here is what I want to say before you close your laptop for winter break.</p>
+
+        <p>The student who turned in the AI essay probably could not have written a strong one on their own. Not because they do not care. Because nobody has shown them exactly how writing is built.</p>
+
+        <p>That is not a character flaw. It is an instruction gap.</p>
+
+        <p>We expect students to analyze, argue, and structure complex ideas on a page. We tell them to make sure they have evidence. We hand back papers with &ldquo;needs more analysis&rdquo; in the margin. And then we wonder why they reach for the shortcut.</p>
+
+        <p>The students who can write were usually taught somewhere along the way. Someone walked them through it. Someone showed them what a claim actually does, what evidence looks like when it is chosen well, what it means to connect the two.</p>
+
+        <p>Most students never got that lesson. They got the assignment.</p>
+
+        <p>Here is what I know after nine years in a middle school classroom: when you teach writing the way you teach anything else, step by step, out loud, with time to practice, students can do it. Not all of them will love it. But they will know how.</p>
+
+        <p>That is the point of Close Read &amp; Co. Not a shortcut. Not a workaround. A system that teaches students to write, so they can do it on their own, on paper, without AI doing the thinking for them.</p>
+
+        <p>More in January. Enjoy your break. You earned it.</p>
+
+        <div class="post-sig">
+          <p>Katja Brooks<br>Founder, Close Read &amp; Co</p>
+        </div>
+      </div>
+
+      <div class="post-cta">
+        <p>The Writing Box launches March 2027.<br>Be the first to know.</p>
+        <a class="btn-primary" href="/#notify">Get launch updates</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Close Read &amp; Co</p>
+    <a href="mailto:hello@closereadco.com">hello@closereadco.com</a>
+  </footer>
+
+</body>
+</html>
