@@ -112,6 +112,23 @@ Structure questions around instructional decisions, not cosmetic preferences:
 
 ---
 
+## Market context: TpT disruption (December 2026)
+
+TpT has changed its selling tiers and rules. Sellers are leaving in significant numbers and moving to direct-sell platforms (their own sites, Payhip, Stan Store, etc.). This is a tailwind for CRC, which was already positioned for direct sales before this shift began.
+
+**What this means for buyers:** Buyers do not automatically follow sellers to Google. They follow sellers they have a relationship with — through email or social. Buyers without that relationship will search wherever the best resources are. As TpT quality and inventory shift, more buyers will land on Google. The transition is gradual, not immediate.
+
+**What this means for CRC:**
+- CRC's direct-sell positioning is ahead of the market, not behind it
+- Getting SEO infrastructure in place now — before the migration fully happens — is an advantage
+- A Payhip product page alone will not rank on Google; CRC needs content (blog, Pinterest, eventually YouTube) to capture displaced buyers
+- The full direct-sell discovery stack: Google search + Pinterest (feeds Google) + TikTok/Instagram (top-of-funnel awareness) + email (repeat buyers)
+- TikTok is already live (@closereadco). The rest of the stack needs to be built.
+
+*Source: Katja's direct knowledge of TpT platform changes, December 2026.*
+
+---
+
 ## Target customer
 
 **The Overwhelmed ELA Teacher**
@@ -142,18 +159,23 @@ What this customer says: *"I know what good writing looks like. I just don't kno
 
 ## Product ladder (with pricing hypotheses)
 
+**Two versions — build product version first. Workshop version comes after boxes are proven.**
+
+### Product version (pre-built, for the general market)
+
 | Product | Price | What it is |
 |---|---|---|
-| Free Writing Starter Box | $0 | Diagnostic, 5-day mini-unit, rubric, sample lessons |
-| Writing Skill Box | $9–19 | Targeted instruction for one writing skill |
-| Complete Writing Unit Box | $29–59 | Complete genre-based instructional unit |
-| Semester Writing Box | $99–179 | Multiple coordinated units with pacing |
-| Customized Full Year Box | $249–499 | Personalized annual writing curriculum |
+| Writing Type Box | $29–59 | One writing type, one grade band — explicit instruction, grading tools, works with any text |
+| Grade Band Bundle | $99–179 | All writing types for one grade band |
+| Full Year Box | $249–499 | Complete writing curriculum for one grade band |
 | School / District License | Custom | Multi-teacher access, vertical alignment, implementation support |
 
-*These are hypotheses for market testing, not verified market rates.*
+Build sequence: one writing type → full year → text-type specific (short story, novel, poetry) → state-specific (VA, NY, TX, CA, FL)
 
-**Important distinction:** Separate standard (editable) Writing Boxes from fully customized Writing Boxes — otherwise customization labor will eat margin on low-ticket units.
+### Workshop version (comes later)
+Teachers answer ~4 rounds of questions; Claude generates a customized box. Do not build until product boxes are established.
+
+*Pricing above is hypotheses for market testing, not verified market rates.*
 
 ---
 
@@ -195,6 +217,67 @@ These address a more specific and urgent problem than general curriculum plannin
 | Teachers have mandated curricula | Offer supplemental AND standalone modes |
 | Teacher-name attribution confusion | Distinguish personalization from authorship |
 | PDF locking conflicts with editability | Separate editable teaching files from protected distribution copies |
+
+---
+
+## Competitive landscape — 8 ELA platforms (December 2026)
+
+*Researched December 2026. All findings are directional; prices not verified where sites link out to TpT.*
+
+### Site-by-site snapshot
+
+| Site | Owner | Focus | Grade | Paid products | Free lead magnets | Sells on TpT? |
+|---|---|---|---|---|---|---|
+| Read It Write It Learn It | — | Writing instruction | 4–8 | Argument Games unit, bell ringer journals, foldable proofreading checklists | Writing Workshop Program Guide (email opt-in) | Yes |
+| Mud and Ink Teaching | — | Inquiry-based ELA | 6–12 | Synthesis/argumentative essay bundle | Gallery walk activity (email opt-in) | Yes |
+| Cult of Pedagogy | Jennifer Gonzalez | Cross-subject PD | K–12 | Writing Units (grade-agnostic), Grammar Gap Fillers (24 mini-lessons), courses | No visible freebie on main pages | Yes (classroom materials) |
+| Three Heads | — | Secondary ELA | 9–12 | Full units on TpT | Rubric template + parent email template (email opt-in) | Yes |
+| Building Book Love | — | Literature/reading | 6–12 | PD workshops, reading resources | Comment-to-receive freebies via Instagram | Yes |
+| ELA Brave and True | Marilyn Yung | Poetry, American Lit | 6–12 | 2 items on own site ($3, $8); more on TpT | 7+ free PDFs with no email gate; some tied to blog posts | Yes |
+| Hey Natayle | Natayle | Grammar/morphology | Gr. 6 | Argumentative evidence mini-lesson ($4), morphology units | Free posters and cheat sheets | Yes |
+| Mr & Mrs Social Studies | — | Social studies | 4–8 | Editable templates, word walls, unit bundles | "Question of the day" routines | Yes |
+
+### What nobody is doing
+
+None of these platforms offer:
+
+- A complete writing box covering student instruction + teacher management + grading tools in one purchase
+- A grading suite (rubric + scoring spreadsheet + AI grading prompt)
+- Sub plans, parent communication, and admin data sheets tied to a specific unit
+- Identity generator for FERPA-safe grading
+- Binder ring reference materials (anchor charts, annotation guides, handheld cards)
+- Grade-band-specific, genre-specific depth (they sell generic or grade-agnostic products)
+- A "no devices on student end" positioning — almost all assume student tech access
+- Direct-sell infrastructure independent of TpT (all 8 sell primarily or exclusively through TpT)
+
+### Product ideas worth noting
+
+- **Argument Games** (Read It Write It Learn It): interactive argumentation practice before writing — could become a standalone add-on or launch-week freebie
+- **Grammar Gap Fillers** (Cult of Pedagogy): 24-lesson format per grammar rule — the format translates to a sentence-level writing series
+- **Bell ringer journals** (Read It Write It Learn It): daily writing warm-ups — fits neatly as an add-on or standalone product
+- **Foldable proofreading checklists** (Read It Write It Learn It): student-facing editing tool — aligns with our binder ring concept
+- **Parent communication template** (Three Heads): confirms teachers want ready-made parent communication — validates our Manage category
+
+### Free resource ideas worth adopting
+
+- **Writing Workshop Program Guide** (Read It Write It Learn It model): a scope and sequence or program overview PDF as the email lead magnet — highest-value format
+- **Free single lesson preview**: one complete lesson from the box (not a watered-down sampler), gated behind email opt-in
+- **Annotation guide**: free, single-page, binder ring format — demonstrates the product philosophy before purchase
+- **Rubric + self-assessment tool**: one-page PDF combining teacher scoring and student self-review — demonstrates the dual-use rubric concept
+- **Parent communication template**: single email template for "Here's what we're doing in writing this unit" — no other site bundles this inside a product
+
+### Freebie delivery patterns observed
+
+- Email opt-in: most sites use this for their highest-value freebies (program guides, rubric templates, parent emails)
+- No gate: ELA Brave and True distributes most freebies without an email (download counts suggest this builds traffic but not list)
+- Instagram comment-to-receive: Building Book Love uses this to merge social and email — high engagement, requires Instagram presence
+- Freebie-to-blog-post funnel: each ELA Brave and True freebie links to a companion blog post explaining how to use it — strong content SEO pattern
+
+### CRC competitive position
+
+CRC is building the most complete, grade-band-specific, grading-ready writing box in this market. No competitor has the grading suite. No competitor offers the management layer (sub plans, parent notes, admin data). No competitor sells the full instructional package (student + teacher + grading) as a single product.
+
+The gap is real. The risk is execution: the box has to deliver on all of it.
 
 ---
 

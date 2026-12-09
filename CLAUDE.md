@@ -10,7 +10,7 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 ## Start here every session
 1. Read `now.md` in the HQ repo (`/Users/tristiepurdie/Katja Brooks LLC/now.md`) for current focus
 2. Read memory at `/Users/tristiepurdie/.claude/projects/-Users-tristiepurdie-Katja-Brooks-LLC/memory/project-closereadco.md`
-3. Brand standards live in memory — always use CRC colors and brand voice
+3. Read `brand/brand-voice.md` for all content and copy work
 
 ## What lives here
 

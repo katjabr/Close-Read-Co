@@ -1,0 +1,106 @@
+# Close Read & Co. — Brand Voice
+
+## The core truth
+I am a teacher at heart and in craft. Writing is a skill, and every student can build it — with explicit instruction, real practice, and a teacher who believes that.
+
+That's it. That's the whole brand. Everything else flows from this.
+
+## Who we are
+Close Read & Co. builds done-for-you writing systems for grades 6–12. No wasted prep time. No vague prompts hoping students figure it out. Explicit instruction that gets students writing — by hand, one skill at a time.
+
+## Positioning statements
+- **"Build the writer before you build the essay."** The student comes first. The product is scaffolded instruction that builds writer identity and skill.
+- **"Every writer starts on paper."** No devices on the student end. Hand-writing is not old-fashioned — it is intentional.
+
+## Who we serve
+Teachers who know writing matters but feel like they're teaching it without a net. English teachers, language arts teachers, writing workshop teachers in grades 6–12. They want something they can trust and hand to students Monday morning.
+
+## How we want teachers to feel
+**Capable and relieved.** Not just inspired to try something new — actually ready to open the box and teach. And relieved that someone finally built the thing they've been making themselves for ten years.
+
+## Voice in one line
+Direct, warm, and built on expertise — no fluff, no hedging, no performing.
+
+---
+
+## Tone attributes
+
+| We are | We are not |
+|--------|------------|
+| Warm | Soft / cheerleader |
+| Direct | Cold or blunt |
+| Expert | Preachy or top-down |
+| Plain-spoken | Jargon-heavy (ELA or education buzzwords) |
+| Confident | Apologetic or over-qualifying |
+| Practical | Hype-driven |
+| Grounded in teaching | Abstract / theoretical |
+| Faith-rooted | Preachy |
+
+---
+
+## Voice in practice
+
+### How we open copy
+Lead with what's real and useful. Start where the teacher already is — overwhelmed, grading stacks of hollow paragraphs, running out of time. No big-claim hooks. No "most teachers are doing this wrong."
+
+> Writing instruction does not have to be this hard. It just has to be explicit.
+
+> You already know the standard. The box gives you the sequence.
+
+### Sentence style
+- Short sentences. One idea at a time.
+- Plain words over edu-jargon. If a simpler word works, use it.
+- Write like you're talking to a trusted colleague, not presenting at a conference.
+- Don't pad. If you've said it, stop.
+
+### What we say
+- "Argumentative writing," never "argument essay"
+- "Print-based, completed by hand" — not "unplugged" or "analog"
+- "Explicit instruction" — not "engaging activities" or "fun lessons"
+- "Grading suite" — not "assessment bundle"
+- "Writing box" — not "unit" or "bundle"
+
+### What we never say
+- "Game-changing" or "revolutionary"
+- "Transformative learning experience"
+- "Take your writing instruction to the next level"
+- "Engaging, rigorous, and standards-aligned" (all three stacked like that)
+- Anything that sounds like a TpT listing
+
+---
+
+## The pedagogy behind the voice
+
+**Growth mindset.** Writing is a skill that grows with practice, feedback, and revision. Every CRC product reflects this. We never frame struggle as failure — we frame it as the next step in growth. The language in rubrics, feedback banks, and peer review guides should reflect this.
+
+**Explicit instruction.** Students do not learn to write by being told to write. They learn from models, scaffolds, explicit practice, and structured feedback. The box is the scaffold.
+
+**No devices on the student end.** This is not a tech limitation. It is a pedagogical position. Hand-writing builds critical thinking. Students who write by hand engage more deeply with their ideas. This is a brand position, not a product spec.
+
+---
+
+## The faith element
+Every Close Read & Co. writing box includes a Bible verse. This reflects who we are. It is chosen with intention, placed consistently, and not explained away. It is not decorative — it is a statement about the values behind the work.
+
+---
+
+## Internal compass (not for public copy)
+**Empire, not corner store.** Every pricing decision, every product decision, every platform choice reflects the scale of the vision. We do not underprice. We do not shrink.
+
+---
+
+## Stop Slop — always apply
+- No adverbs modifying verbs or adjectives
+- No em dashes
+- No throat-clearing openers ("In today's world...", "As a teacher...")
+- No binary contrasts ("Not just X, but Y")
+- No passive voice
+- No "that said," "having said that," "with that in mind"
+- Read every piece three times before delivering
+
+---
+
+## Related
+- Brand colors and tokens: `tokens.css`, `tokens.json`
+- Logos: `logos/`
+- CRC product scope rules: memory — project-closereadco
