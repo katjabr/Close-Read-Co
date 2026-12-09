@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Workshop Deck</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Permanent+Marker&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* ============================================================
+       BRAND TOKENS — change these five values (and the Google Fonts
+       link above) to re-skin the entire deck. Nothing else needs
+       touching. The workshop-brand skill gives you your own values.
+       ============================================================ */
+    --cream:  #faf9f6;
+    --ink:    #1d2b2b;
+    --teal:   #396a6b;
+    --coral:  #f17a51;
+    --mint:   #97d3b4;
+    --white:  #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'DM Sans', system-ui, sans-serif;
+    overflow: hidden;
+  }
+
+  /* ---- Slide engine ---- */
+  .deck { position: fixed; inset: 0; }
+  .slide {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    padding: 4vh 5vw;
+    opacity: 0; visibility: hidden;
+    transform: translateY(18px);
+    transition: opacity .35s ease, transform .35s ease, visibility .35s;
+    background:
+      radial-gradient(circle at 12% 12%, rgba(151,211,180,.18) 0%, transparent 34%),
+      radial-gradient(circle at 88% 90%, rgba(241,122,81,.12) 0%, transparent 38%),
+      var(--cream);
+  }
+  .slide.active { opacity: 1; visibility: visible; transform: translateY(0); }
+  .inner { width: min(1180px, 100%); position: relative; z-index: 2; text-align: center; }
+  .inner.left { text-align: left; }
+
+  /* dotted notebook edge */
+  .slide::after {
+    content: ""; position: absolute; inset: 14px; pointer-events: none;
+    border: 3px dashed rgba(29,43,43,.12); border-radius: 18px;
+  }
+
+  /* ---- Type ---- */
+  .eyebrow {
+    font-family: 'Bowlby One SC', sans-serif;
+    font-size: clamp(13px, 1.4vw, 18px);
+    display: inline-block;
+    background: var(--teal); color: var(--cream);
+    padding: 5px 18px; transform: rotate(-2deg);
+    border: 3px solid var(--ink); box-shadow: 5px 5px 0 0 var(--ink);
+    margin-bottom: clamp(18px, 3.4vh, 34px);
+    letter-spacing: .5px;
+  }
+  .eyebrow.coral { background: var(--coral); }
+  .eyebrow.mint  { background: var(--mint); color: var(--ink); }
+
+  h1, .headline {
+    font-family: 'Bowlby One SC', sans-serif;
+    font-size: clamp(30px, 5vw, 62px);
+    line-height: 1.14;
+    text-transform: uppercase;
+    margin-bottom: clamp(14px, 2.6vh, 26px);
+  }
+  .headline .hl {
+    display: inline-block; padding: 0 16px;
+    border: 3px solid var(--ink); box-shadow: 5px 5px 0 0 var(--ink);
+    transform: rotate(-1.5deg);
+    background: var(--mint);
+  }
+  .headline .hl.coral { background: var(--coral); color: var(--cream); }
+  .headline .hl.teal  { background: var(--teal);  color: var(--cream); }
+
+  .marker {
+    font-family: 'Permanent Marker', cursive;
+    color: var(--teal);
+    font-size: clamp(18px, 2.2vw, 30px);
+    transform: rotate(-1deg); display: inline-block;
+  }
+  .marker.coral { color: var(--coral); }
+
+  .body, li {
+    font-size: clamp(17px, 1.9vw, 26px);
+    line-height: 1.5;
+  }
+  .body.dim { color: rgba(29,43,43,.72); }
+  .small { font-size: clamp(13px, 1.3vw, 17px); color: rgba(29,43,43,.6); }
+  strong { font-weight: 700; }
+
+  /* ---- Components ---- */
+  .bignum {
+    font-family: 'Bowlby One SC', sans-serif;
+    font-size: clamp(84px, 15vw, 190px);
+    line-height: 1;
+    color: var(--coral);
+    text-shadow: 6px 6px 0 var(--ink);
+    margin: 1vh 0 2vh;
+  }
+  .card {
+    background: var(--white);
+    border: 3px solid var(--ink);
+    box-shadow: 6px 6px 0 0 var(--ink);
+    border-radius: 6px;
+    padding: clamp(16px, 2.6vh, 30px) clamp(18px, 2.2vw, 34px);
+    text-align: left;
+  }
+  .card + .card { margin-top: 14px; }
+  .card.tilt-l { transform: rotate(-1deg); }
+  .card.tilt-r { transform: rotate(1deg); }
+  .card.mint  { background: var(--mint); }
+  .card.teal  { background: var(--teal); color: var(--cream); }
+  .card.coral { background: var(--coral); color: var(--cream); }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: stretch; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; align-items: stretch; }
+
+  ul.ticks { list-style: none; text-align: left; }
+  ul.ticks li { padding-left: 40px; position: relative; margin-bottom: clamp(8px, 1.6vh, 16px); }
+  ul.ticks li::before {
+    content: "★"; position: absolute; left: 0; top: 0;
+    color: var(--coral); font-size: 1.1em;
+  }
+  .card.teal ul.ticks li::before, .card.coral ul.ticks li::before { color: var(--mint); }
+
+  ol.steps { list-style: none; counter-reset: s; text-align: left; }
+  ol.steps li { counter-increment: s; padding-left: 58px; position: relative; margin-bottom: clamp(10px, 1.8vh, 18px); }
+  ol.steps li::before {
+    content: counter(s);
+    position: absolute; left: 0; top: -2px;
+    font-family: 'Bowlby One SC', sans-serif;
+    background: var(--mint); border: 3px solid var(--ink); box-shadow: 3px 3px 0 0 var(--ink);
+    width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;
+    font-size: 19px; transform: rotate(-3deg);
+  }
+
+  .chat-tag {
+    font-family: 'Bowlby One SC', sans-serif;
+    display: inline-block;
+    background: var(--coral); color: var(--cream);
+    border: 3px solid var(--ink); box-shadow: 5px 5px 0 0 var(--ink);
+    padding: 6px 20px; font-size: clamp(15px, 1.7vw, 22px);
+    transform: rotate(2deg); margin-bottom: 24px;
+  }
+  .demo-tag {
+    font-family: 'Permanent Marker', cursive;
+    display: inline-block;
+    background: var(--white); color: var(--teal);
+    border: 3px dashed var(--teal);
+    padding: 8px 24px; font-size: clamp(17px, 2vw, 26px);
+    transform: rotate(-2deg); margin-top: 26px;
+  }
+
+  .stat-src { font-size: clamp(11px, 1.1vw, 14px); color: rgba(29,43,43,.5); margin-top: 14px; }
+
+  .foot-links { margin-top: 3vh; }
+  .foot-links .marker { font-size: clamp(16px, 1.8vw, 24px); }
+
+  /* ---- Controls ---- */
+  .hud {
+    position: fixed; bottom: 14px; right: 18px; z-index: 50;
+    display: flex; gap: 8px; align-items: center;
+    font-family: 'DM Sans', sans-serif; font-size: 13px; color: rgba(29,43,43,.55);
+    user-select: none;
+  }
+  .hud button {
+    font-family: 'Bowlby One SC', sans-serif; font-size: 13px;
+    background: var(--white); border: 2px solid var(--ink); box-shadow: 3px 3px 0 0 var(--ink);
+    padding: 5px 12px; cursor: pointer; color: var(--ink);
+  }
+  .hud button:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 0 var(--ink); }
+
+  @media (max-width: 760px) {
+    .grid2, .grid3 { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+  <!-- ============================================================
+       COMPONENT LIBRARY — each slide below demonstrates one pattern.
+       Copy, reorder and rewrite freely. Delete what you don't use.
+       Full structure guide: ../SKILL.md (the Wright Mode run-of-show).
+       ============================================================ -->
+
+  <!-- PATTERN 1 · TITLE SLIDE -->
+  <section class="slide active">
+    <div class="inner">
+      <span class="eyebrow">your name · live workshop</span>
+      <h1 class="headline">Your workshop <span class="hl coral">title here</span></h1>
+      <p class="body">Your one-line promise — the transformation, not the tech.</p>
+      <p class="marker" style="margin-top:2.5vh;">90 minutes · replay note · chat is OPEN</p>
+    </div>
+  </section>
+
+  <!-- PATTERN 2 · CHAT PROMPT (engagement) -->
+  <section class="slide">
+    <div class="inner">
+      <span class="chat-tag">DROP IT IN THE CHAT</span>
+      <h1 class="headline" style="font-size:clamp(26px,3.8vw,48px);">Your poll question</h1>
+      <div class="card tilt-l" style="max-width:820px;margin:0 auto;">
+        <p class="body">A number, 1 to 3:</p>
+        <ul class="ticks" style="margin-top:12px;">
+          <li><strong>1</strong> — option one</li>
+          <li><strong>2</strong> — option two</li>
+          <li><strong>3</strong> — option three</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATTERN 3 · NUMBERED PLAN / STEPS -->
+  <section class="slide">
+    <div class="inner">
+      <span class="eyebrow mint">today</span>
+      <h1 class="headline" style="font-size:clamp(26px,3.8vw,48px);">Here's the plan</h1>
+      <div style="max-width:860px;margin:0 auto;">
+        <ol class="steps">
+          <li>First agenda item</li>
+          <li>Second agenda item</li>
+          <li>What they'll leave with — <strong>your promise again</strong></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATTERN 4 · BIG NUMBER (story / stat moment) -->
+  <section class="slide">
+    <div class="inner">
+      <span class="eyebrow">my story</span>
+      <div class="bignum">42</div>
+      <p class="body"><strong>your number.</strong> The one-line context for it.</p>
+      <p class="body dim" style="margin-top:1.2vh;">The follow-up line that makes it land.</p>
+    </div>
+  </section>
+
+  <!-- PATTERN 5 · CITED STAT -->
+  <section class="slide">
+    <div class="inner">
+      <span class="eyebrow">why this matters</span>
+      <h1 class="headline" style="font-size:clamp(26px,4vw,52px);"><span class="hl coral">X%</span> headline stat claim</h1>
+      <p class="body">The supporting sentence that turns the number into their opportunity.</p>
+      <p class="stat-src">Source name, year — never present an uncited number</p>
+    </div>
+  </section>
+
+  <!-- PATTERN 6 · TWO-CARD COMPARE -->
+  <section class="slide">
+    <div class="inner">
+      <span class="eyebrow coral">this vs that</span>
+      <div class="grid2" style="max-width:980px;margin:0 auto;">
+        <div class="card tilt-l">
+          <p class="marker">Option A</p>
+          <p class="body dim" style="margin-top:8px;">Why it works, when to pick it.</p>
+        </div>
+        <div class="card tilt-r">
+          <p class="marker coral">Option B</p>
+          <p class="body dim" style="margin-top:8px;">Why it works, when to pick it.</p>
+        </div>
+      </div>
+      <div class="card mint" style="max-width:980px;margin:22px auto 0;">
+        <p class="body"><strong>Your take:</strong> the recommendation you actually give.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATTERN 7 · TICK LIST (teaching content) -->
+  <section class="slide">
+    <div class="inner left">
+      <span class="eyebrow mint">takeaway 1</span>
+      <h1 class="headline" style="font-size:clamp(26px,3.8vw,48px);">Teach the <span class="hl">thing</span></h1>
+      <ul class="ticks" style="max-width:920px;">
+        <li><strong>Point one</strong> — sparse; you talk around the slide</li>
+        <li><strong>Point two</strong> — max ~30 words of body text per slide</li>
+        <li><strong>Point three</strong> — fundamentals ALWAYS land; assume zero background</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PATTERN 8 · LIVE DEMO MARKER -->
+  <section class="slide">
+    <div class="inner">
+      <span class="eyebrow">watch this</span>
+      <h1 class="headline" style="font-size:clamp(26px,3.8vw,48px);">Demo time</h1>
+      <p class="body">One line on what you're about to show and why it matters to THEM.</p>
+      <span class="demo-tag">⤷ LIVE DEMO — flip to your screen-share; this slide holds your place</span>
+    </div>
+  </section>
+
+  <!-- PATTERN 9 · SELF-IDENTIFY CLOSE (three camps) -->
+  <section class="slide">
+    <div class="inner">
+      <span class="eyebrow">right now, you're one of three people</span>
+      <div class="grid3" style="max-width:1120px;margin:0 auto;">
+        <div class="card tilt-l">
+          <p class="marker coral">Camp 1</p>
+          <p class="body dim" style="font-size:.85em;margin-top:8px;">"Not for me." — Thank them warmly. No pitch. They'll remember the grace.</p>
+        </div>
+        <div class="card">
+          <p class="marker">Camp 2</p>
+          <p class="body dim" style="font-size:.85em;margin-top:8px;">"Just checking I'm on track." — Confirm it, then ask them to share you with ONE person.</p>
+        </div>
+        <div class="card tilt-r">
+          <p class="marker coral">Camp 3</p>
+          <p class="body dim" style="font-size:.85em;margin-top:8px;"><strong>"I want more."</strong> — The next slide is for them. They raised their own hand.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATTERN 10 · ONE CLEAR NEXT STEP + QR -->
+  <section class="slide">
+    <div class="inner">
+      <span class="eyebrow">the one next step</span>
+      <h1 class="headline" style="font-size:clamp(26px,3.8vw,48px);">Work with me: <span class="hl coral">your offer</span></h1>
+      <div class="grid3" style="max-width:1120px;margin:0 auto;grid-template-columns:1fr 1fr auto;">
+        <div class="card tilt-l">
+          <p class="marker">The offer</p>
+          <p class="body" style="margin-top:8px;font-size:.9em;">ONE path. Not a menu. What it is + what it costs.</p>
+        </div>
+        <div class="card coral tilt-r">
+          <p class="marker" style="color:var(--cream);">Fast-action bonus</p>
+          <p class="body" style="margin-top:8px;font-size:.9em;">Act within 48 hours → get [bonus]. A bonus beats a discount, every time.</p>
+        </div>
+        <div class="card" style="text-align:center;padding:16px;">
+          <!-- generate a QR for your link and save it next to this file -->
+          <img src="qr.svg" alt="QR code" style="width:clamp(120px,14vw,180px);height:auto;display:block;margin:0 auto;" />
+          <p class="marker" style="font-size:15px;margin-top:6px;">scan me</p>
+        </div>
+      </div>
+      <p class="marker" style="margin-top:2vh;">your-link-here.com</p>
+    </div>
+  </section>
+
+  <!-- PATTERN 11 · Q&A / THANKS -->
+  <section class="slide">
+    <div class="inner">
+      <span class="eyebrow mint">live Q&amp;A</span>
+      <h1 class="headline">Ask me <span class="hl">anything</span></h1>
+      <p class="body">Your business. Your questions. Go.</p>
+      <div class="foot-links">
+        <p class="marker">@your_handle · your-link-here.com</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div class="hud">
+  <button id="prev">←</button>
+  <span id="counter">1 / 30</span>
+  <button id="next">→</button>
+  <span style="margin-left:8px;">F = fullscreen</span>
+</div>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const total = slides.length;
+  let idx = 0;
+  const counter = document.getElementById('counter');
+
+  function go(n) {
+    if (n < 0 || n >= total) return;
+    slides[idx].classList.remove('active');
+    idx = n;
+    slides[idx].classList.add('active');
+    counter.textContent = (idx + 1) + ' / ' + total;
+  }
+
+  document.getElementById('next').addEventListener('click', () => go(idx + 1));
+  document.getElementById('prev').addEventListener('click', () => go(idx - 1));
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); go(idx + 1); }
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(idx - 1); }
+    else if (e.key === 'Home') { go(0); }
+    else if (e.key === 'End') { go(total - 1); }
+    else if (e.key === 'f' || e.key === 'F') {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+      else document.exitFullscreen();
+    }
+  });
+
+  // click right/left thirds to navigate
+  document.getElementById('deck').addEventListener('click', (e) => {
+    if (e.target.closest('.hud')) return;
+    const x = e.clientX / window.innerWidth;
+    if (x > 0.65) go(idx + 1);
+    else if (x < 0.35) go(idx - 1);
+  });
+</script>
+</body>
+</html>

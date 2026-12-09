@@ -1,0 +1,21 @@
+👋 WELCOME TO THE AI WORKSHOP KIT
+
+You only need to do ONE thing to start:
+
+    → Double-click the file called
+      "① START HERE — open me.html"
+
+It opens in your web browser and it's your map for the whole
+thing — it tells you exactly what to do, one step at a time.
+
+That's it. You don't need to open anything else in this folder.
+
+------------------------------------------------------------
+The "kit-files" folder holds the skills Claude uses behind the
+scenes. You never have to open it yourself — Claude reads it for
+you. Leave it be.
+
+No Claude? Open the map anyway — every step has a ChatGPT version.
+------------------------------------------------------------
+
+Stuck? DM Brooke the word KIT in Skool.

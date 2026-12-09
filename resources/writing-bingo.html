@@ -41,6 +41,7 @@
       margin: 0 auto;
     }
 
+    /* ---- Student header ---- */
     .fields {
       display: flex;
       gap: 20px;
@@ -65,6 +66,7 @@
 
     .field.short .line { min-width: 56px; }
 
+    /* ---- Title ---- */
     .bingo-title {
       text-align: center;
       font: 600 52px/1 var(--font-display);
@@ -85,6 +87,7 @@
       margin-bottom: 20px;
     }
 
+    /* ---- Grid ---- */
     table {
       width: 100%;
       border-collapse: collapse;
@@ -117,20 +120,26 @@
       font: 700 11.5px/17px var(--font-body);
     }
 
-    .instructions { margin-bottom: 20px; }
+    /* ---- Instructions ---- */
+    .instructions {
+      margin-bottom: 20px;
+    }
 
     .instructions h2 {
       font: 600 14px/1 var(--font-display);
       margin-bottom: 10px;
     }
 
-    .instructions ol { padding-left: 18px; }
+    .instructions ol {
+      padding-left: 18px;
+    }
 
     .instructions li {
       font: 400 12px/20px var(--font-body);
       margin-bottom: 3px;
     }
 
+    /* ---- Footer ---- */
     .footer {
       text-align: right;
       font: 400 10px/1 var(--font-body);
@@ -139,6 +148,7 @@
       margin-top: 12px;
     }
 
+    /* ---- Teacher page ---- */
     .page-break {
       page-break-before: always;
       padding-top: 36px;
@@ -157,7 +167,9 @@
       margin: 20px 0 8px;
     }
 
-    .teacher ul { padding-left: 18px; }
+    .teacher ul {
+      padding-left: 18px;
+    }
 
     .teacher li {
       font: 400 13px/22px var(--font-body);
@@ -172,6 +184,7 @@
 </head>
 <body>
 
+  <!-- Student header -->
   <div class="fields">
     <div class="field" style="flex:2">
       <label>Name:</label>
@@ -187,11 +200,13 @@
     </div>
   </div>
 
+  <!-- Title -->
   <h1 class="bingo-title">
     <span class="tc">B</span><span class="ink">I</span><span class="tc">N</span><span class="ink">G</span><span class="tc">O</span>
   </h1>
   <p class="bingo-sub">Writing Skills Challenge</p>
 
+  <!-- Grid -->
   <table>
     <thead>
       <tr>
@@ -221,26 +236,27 @@
         <td>List 3 pieces of evidence you could use in a paragraph</td>
         <td>Rewrite a weak topic sentence so the claim is stronger</td>
         <td class="free">FREE SPACE: Write one sentence you are proud of. Read it aloud.</td>
-        <td>Peer-review a classmate’s paragraph — mark the claim and evidence</td>
+        <td>Peer-review a classmate's paragraph — mark the claim and evidence</td>
         <td>Share your paragraph with a peer. Ask: is my claim clear?</td>
       </tr>
       <tr>
-        <td>Replace a vague word (“good,” “bad,” “nice”) with a more precise one</td>
+        <td>Replace a vague word ("good," "bad," "nice") with a more precise one</td>
         <td>Find a run-on sentence in your writing and fix it</td>
         <td>Write a sentence that explains WHY your evidence matters (commentary)</td>
         <td>Use two different transition words in the same piece</td>
-        <td>Write 1–2 sentences of context that set up a piece of evidence</td>
+        <td>Write 1-2 sentences of context that set up a piece of evidence</td>
       </tr>
       <tr>
         <td>Read your paragraph aloud — fix one sentence that sounds off</td>
         <td>Write a hook that opens with a question</td>
-        <td>Rewrite your conclusion without starting with “In conclusion”</td>
-        <td>Write a sentence that answers: “So what does this prove?”</td>
+        <td>Rewrite your conclusion without starting with "In conclusion"</td>
+        <td>Write a sentence that answers: "So what does this prove?"</td>
         <td>Write a two-sentence introduction for a new piece</td>
       </tr>
     </tbody>
   </table>
 
+  <!-- Student instructions -->
   <div class="instructions">
     <h2>How to play</h2>
     <ol>
@@ -253,6 +269,7 @@
 
   <p class="footer">closereadco.com</p>
 
+  <!-- PAGE 2: Teacher Notes -->
   <div class="page-break">
     <div class="teacher">
       <h2>For Teachers</h2>

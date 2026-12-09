@@ -84,6 +84,7 @@
     nav a:hover { opacity: 1; color: var(--terracotta); }
     nav a.active { opacity: 1; color: var(--terracotta); }
 
+    /* ---- Hero ---- */
     .hero {
       max-width: 680px;
       margin: 72px auto 56px;
@@ -111,6 +112,7 @@
       max-width: 520px;
     }
 
+    /* ---- Resource grid ---- */
     .resource-grid {
       max-width: 680px;
       margin: 0 auto 72px;
@@ -138,8 +140,10 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      overflow: hidden;
     }
 
+    /* Mini bingo preview */
     .mini-bingo {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
@@ -163,7 +167,9 @@
       border-radius: 1px;
     }
 
-    .mini-bingo .cell.free { background: var(--warm-gray); }
+    .mini-bingo .cell.free {
+      background: var(--warm-gray);
+    }
 
     .card-tags {
       display: flex;
@@ -207,12 +213,15 @@
 
     .btn-resource:hover { background: var(--sage); }
 
+    /* ---- Coming soon card ---- */
     .resource-card.coming {
-      opacity: 0.45;
+      opacity: 0.5;
       pointer-events: none;
     }
 
-    .resource-card.coming .card-preview { background: var(--warm-gray); }
+    .resource-card.coming .card-preview {
+      background: var(--warm-gray);
+    }
 
     .coming-label {
       font: 700 11px/1 var(--font-body);
@@ -223,6 +232,7 @@
       margin-top: auto;
     }
 
+    /* ---- Notify strip ---- */
     .notify-strip {
       background: var(--sage);
       padding: 48px 32px;
@@ -314,6 +324,7 @@
     <nav>
       <a href="/#what">What we build</a>
       <a href="/free.html" class="active">Free resources</a>
+      <a href="/shop.html">Shop</a>
       <a href="/#blog">Blog</a>
       <a href="/about.html">About</a>
       <a href="/#notify">Get notified</a>
@@ -329,6 +340,7 @@
 
     <div class="resource-grid">
 
+      <!-- Resource 1: Writing Bingo -->
       <div class="resource-card">
         <div class="card-preview">
           <div class="mini-bingo">
@@ -354,17 +366,21 @@
         <a class="btn-resource" href="/resources/writing-bingo.html" target="_blank">Print it free &rarr;</a>
       </div>
 
+      <!-- Coming soon card -->
       <div class="resource-card coming" aria-hidden="true">
         <div class="card-preview"></div>
-        <div class="card-tags"><span class="tag">Coming soon</span></div>
+        <div class="card-tags">
+          <span class="tag">Coming soon</span>
+        </div>
         <h2>More coming</h2>
         <p>Get notified when the next free resource drops.</p>
-        <span class="coming-label">Before launch</span>
+        <span class="coming-label">Coming before launch</span>
       </div>
 
     </div>
   </main>
 
+  <!-- Email strip -->
   <div class="notify-strip">
     <h2>More resources on the way.</h2>
     <p>Get notified when the next free resource drops. One email, no fluff.</p>

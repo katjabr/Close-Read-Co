@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Close Read &amp; Co.</title>
+  <meta name="description" content="Writing resources for grades 6–12. Explicit instruction, ready to teach.">
+  <link rel="icon" type="image/svg+xml" href="/brand/logos/C-favicon-32.svg">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FKT80KP9FQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FKT80KP9FQ');
+  </script>
+  <style>
+    @font-face {
+      font-family: 'Fraunces';
+      font-style: normal;
+      font-weight: 400 600;
+      font-display: swap;
+      src: url(/brand/fonts/fraunces-normal-latin.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'Work Sans';
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: swap;
+      src: url(/brand/fonts/work-sans-latin.woff2) format('woff2');
+    }
+
+    :root {
+      --paper: #FDFAF6;
+      --white: #FFFFFF;
+      --ink: #262525;
+      --terracotta: #B5573F;
+      --sage: #56654F;
+      --warm-gray: #DDDCD4;
+      --font-display: "Fraunces", Georgia, serif;
+      --font-body: "Work Sans", Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font: 400 16px/26px var(--font-body);
+      min-height: 100vh;
+    }
+
+    /* ---- Header ---- */
+    header {
+      border-bottom: 1px solid var(--warm-gray);
+      padding: 20px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .wordmark {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font: 600 22px/1 var(--font-display);
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .wordmark svg { flex-shrink: 0; }
+    .wordmark span { color: var(--terracotta); }
+
+    nav a {
+      font: 600 13px/1 var(--font-body);
+      color: var(--ink);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-left: 28px;
+      opacity: 0.6;
+    }
+
+    nav a:hover { opacity: 1; color: var(--terracotta); }
+    nav a.active { opacity: 1; color: var(--terracotta); }
+
+    /* ---- Hero ---- */
+    .hero {
+      max-width: 680px;
+      margin: 72px auto 56px;
+      padding: 0 32px;
+    }
+
+    .section-label {
+      font: 700 11px/1 var(--font-body);
+      color: var(--terracotta);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font: 400 36px/44px var(--font-display);
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font: 400 18px/30px var(--font-body);
+      color: var(--ink);
+      opacity: 0.65;
+      max-width: 440px;
+      margin-left: 8px;
+    }
+
+    /* ---- Shop grid ---- */
+    .shop-grid {
+      max-width: 960px;
+      margin: 0 auto 72px;
+      padding: 0 32px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    /* ---- Product card ---- */
+    .product-card {
+      background: var(--white);
+      border: 1px solid var(--warm-gray);
+      border-radius: 8px;
+      padding: 28px 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .product-card.coming {
+      opacity: 0.55;
+    }
+
+    .card-preview {
+      background: var(--paper);
+      border: 1px solid var(--warm-gray);
+      border-radius: 4px;
+      height: 120px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    /* Mini document illustration */
+    .doc-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      width: 72px;
+    }
+
+    .doc-line {
+      height: 4px;
+      background: var(--warm-gray);
+      border-radius: 2px;
+      width: 100%;
+    }
+
+    .doc-line.accent { background: var(--terracotta); width: 55%; }
+    .doc-line.accent-sage { background: var(--sage); width: 70%; }
+    .doc-line.short { width: 60%; }
+    .doc-gap { height: 4px; }
+
+    /* Free badge: a small star shape hint */
+    .doc-free {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .free-badge-art {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--terracotta);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .free-badge-art span {
+      font: 700 12px/1 var(--font-body);
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    /* Card meta */
+    .card-tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      font: 700 11px/1 var(--font-body);
+      color: var(--sage);
+      background: rgba(86, 101, 79, 0.1);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 8px;
+      border-radius: 3px;
+    }
+
+    .tag.price {
+      color: var(--terracotta);
+      background: rgba(181, 87, 63, 0.1);
+    }
+
+    .tag.free-tag {
+      color: var(--terracotta);
+      background: rgba(181, 87, 63, 0.1);
+    }
+
+    .product-card h2 {
+      font: 600 18px/26px var(--font-display);
+      color: var(--ink);
+    }
+
+    .product-card p {
+      font: 400 15px/24px var(--font-body);
+      color: var(--ink);
+      opacity: 0.7;
+      flex: 1;
+    }
+
+    .btn-buy {
+      display: inline-block;
+      background: var(--terracotta);
+      color: var(--white);
+      font: 700 13px/1 var(--font-body);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 12px 20px;
+      border-radius: 4px;
+      text-decoration: none;
+      text-align: center;
+      transition: opacity 0.15s;
+      margin-top: 4px;
+    }
+
+    .btn-buy:hover { opacity: 0.85; }
+
+    .btn-free {
+      display: inline-block;
+      background: var(--sage);
+      color: var(--white);
+      font: 700 13px/1 var(--font-body);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 12px 20px;
+      border-radius: 4px;
+      text-decoration: none;
+      text-align: center;
+      transition: opacity 0.15s;
+      margin-top: 4px;
+    }
+
+    .btn-free:hover { opacity: 0.85; }
+
+    .coming-label {
+      font: 700 11px/1 var(--font-body);
+      color: var(--ink);
+      opacity: 0.4;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 12px 0 4px;
+    }
+
+    /* ---- Notify strip ---- */
+    .notify-strip {
+      background: var(--ink);
+      padding: 48px 32px;
+      text-align: center;
+    }
+
+    .notify-strip h2 {
+      font: 400 28px/36px var(--font-display);
+      color: var(--white);
+      margin-bottom: 10px;
+    }
+
+    .notify-strip p {
+      font: 400 16px/26px var(--font-body);
+      color: var(--white);
+      opacity: 0.6;
+      margin-bottom: 24px;
+    }
+
+    .btn-notify {
+      display: inline-block;
+      background: var(--terracotta);
+      color: var(--white);
+      font: 700 13px/1 var(--font-body);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 14px 28px;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+
+    .btn-notify:hover { opacity: 0.85; }
+
+    /* ---- Footer ---- */
+    footer {
+      border-top: 1px solid var(--warm-gray);
+      padding: 24px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    footer p, footer a {
+      font: 400 13px/1 var(--font-body);
+      color: var(--ink);
+      opacity: 0.45;
+      text-decoration: none;
+    }
+
+    footer a:hover { opacity: 0.9; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 26px; line-height: 34px; }
+      header { flex-direction: column; align-items: flex-start; gap: 12px; }
+      footer { flex-direction: column; align-items: flex-start; }
+      nav a { margin-left: 0; margin-right: 20px; }
+      .shop-grid { padding: 0 20px; }
+      .hero { padding: 0 20px; margin-top: 48px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a class="wordmark" href="/">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M0.64 16.32C0.64 12.79 3.34 10.21 7.04 10.21C10.74 10.21 13.44 12.79 13.44 16.32C13.44 19.7 10.57 22.43 7.04 22.43C3.51 22.43 0.64 19.7 0.64 16.32ZM18.56 16.32C18.56 12.79 21.26 10.21 24.96 10.21C28.66 10.21 31.36 12.79 31.36 16.32C31.36 19.7 28.49 22.43 24.96 22.43C21.43 22.43 18.56 19.7 18.56 16.32Z" fill="none" stroke="#262525" stroke-width="1.98"/><path d="M12.41 12.99C13.99 10.19 18.01 10.19 19.59 12.99" fill="none" stroke="#262525" stroke-width="1.98" stroke-linecap="round"/><path d="M1.39 13.39h-2.18M30.61 13.39h2.18" fill="none" stroke="#262525" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Close Read <span>&amp;</span> Co.
+    </a>
+    <nav>
+      <a href="/#what">What we build</a>
+      <a href="/free.html">Free resources</a>
+      <a href="/shop.html" class="active">Shop</a>
+      <a href="/#blog">Blog</a>
+      <a href="/about.html">About</a>
+      <a href="/#notify">Get notified</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="hero">
+      <p class="section-label">The Shop</p>
+      <h1>Writing resources for <span style="white-space:nowrap">grades 6&ndash;12.</span></h1>
+      <p>Explicit instruction, built in sequence. Every resource is ready to open and teach.</p>
+    </div>
+
+    <div class="shop-grid">
+
+      <!-- FREE BOX -->
+      <!-- When ready: replace <span class="coming-label"> with Payhip free download link -->
+      <!-- <a href="https://payhip.com/b/PRODUCT_ID" class="btn-free payhip-buy-button" data-theme="none" data-product="PRODUCT_ID">Get it free &rarr;</a> -->
+      <div class="product-card">
+        <div class="card-preview">
+          <div class="doc-free">
+            <div class="free-badge-art"><span>Free</span></div>
+          </div>
+        </div>
+        <div class="card-tags">
+          <span class="tag free-tag">Free</span>
+          <span class="tag">Grades 6&ndash;12</span>
+        </div>
+        <h2>Writing Starter Box</h2>
+        <p>Five writing warm-ups that show students how good writing is built. Hook, claim, evidence, commentary, revision. Use all five in one week.</p>
+        <span class="coming-label">Drops at launch</span>
+      </div>
+
+      <!-- SKILL BOX -->
+      <!-- When ready: replace <span class="coming-label"> with Payhip buy button -->
+      <!-- <a href="https://payhip.com/b/PRODUCT_ID" class="btn-buy payhip-buy-button" data-theme="none" data-product="PRODUCT_ID">Get it &rarr;</a> -->
+      <div class="product-card">
+        <div class="card-preview">
+          <div class="doc-stack">
+            <div class="doc-line accent"></div>
+            <div class="doc-line"></div>
+            <div class="doc-line short"></div>
+            <div class="doc-gap"></div>
+            <div class="doc-line"></div>
+            <div class="doc-line"></div>
+            <div class="doc-line short"></div>
+            <div class="doc-gap"></div>
+            <div class="doc-line"></div>
+            <div class="doc-line short"></div>
+          </div>
+        </div>
+        <div class="card-tags">
+          <span class="tag price">From $9</span>
+          <span class="tag">Grades 6&ndash;12</span>
+        </div>
+        <h2>Writing Skill Box</h2>
+        <p>Six explicit lessons on one writing skill. Students move from introduction through practice to a finished piece. Each lesson is ready to open and teach.</p>
+        <span class="coming-label">Coming early 2027</span>
+      </div>
+
+      <!-- UNIT BOX -->
+      <!-- When ready: replace <span class="coming-label"> with Payhip buy button -->
+      <!-- <a href="https://payhip.com/b/PRODUCT_ID" class="btn-buy payhip-buy-button" data-theme="none" data-product="PRODUCT_ID">Get it &rarr;</a> -->
+      <div class="product-card coming" aria-hidden="true">
+        <div class="card-preview">
+          <div class="doc-stack">
+            <div class="doc-line accent-sage"></div>
+            <div class="doc-line"></div>
+            <div class="doc-line short"></div>
+            <div class="doc-gap"></div>
+            <div class="doc-line"></div>
+            <div class="doc-line"></div>
+            <div class="doc-line"></div>
+            <div class="doc-gap"></div>
+            <div class="doc-line"></div>
+            <div class="doc-line short"></div>
+          </div>
+        </div>
+        <div class="card-tags">
+          <span class="tag price">From $29</span>
+          <span class="tag">Grades 6&ndash;12</span>
+        </div>
+        <h2>Complete Writing Unit Box</h2>
+        <p>A full instructional sequence from diagnosis through revision. Everything included: lessons, models, mentor texts, and student practice materials.</p>
+        <span class="coming-label">Coming 2027</span>
+      </div>
+
+    </div><!-- /.shop-grid -->
+
+    <!-- Payhip script: uncomment when first product goes live -->
+    <!-- <script src="https://payhip.com/embed-code/generate.js"></script> -->
+
+  </main>
+
+  <section class="notify-strip" id="notify">
+    <h2>First resource drops at launch.</h2>
+    <p>Get the email when it's ready.</p>
+    <a class="btn-notify" href="https://payhip.com/CloseReadCo" target="_blank" rel="noopener">Follow the shop &rarr;</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Close Read &amp; Co.</p>
+    <div>
+      <a href="/free.html">Free resources</a>
+      <a href="/about.html" style="margin-left:20px">About</a>
+      <a href="https://payhip.com/CloseReadCo" target="_blank" rel="noopener" style="margin-left:20px">Payhip store</a>
+    </div>
+  </footer>
+
+</body>
+</html>
