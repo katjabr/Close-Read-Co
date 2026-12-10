@@ -1,4 +1,4 @@
-# Argument and Analytical Writing Scope and Sequence: Grades 6–12
+# Argumentative and Analytical Writing Scope and Sequence: Grades 6-12
 *Close Read & Co.*
 
 ---
