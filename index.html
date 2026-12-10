@@ -365,6 +365,15 @@
       footer { flex-direction: column; align-items: flex-start; }
     }
   </style>
+  <!-- MailerLite Universal -->
+  <script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2859734');
+  </script>
+  <!-- End MailerLite Universal -->
 </head>
 <body>
 
@@ -443,19 +452,7 @@
       <h2>Launching March 2027.</h2>
       <p>Be the first to know when the Writing Box is ready. One email when the doors open.</p>
 
-      <div id="notify-form-wrap">
-        <form action="https://app.kit.com/forms/10299411/subscriptions" method="post" target="kit-frame" id="notify-form">
-          <input type="email" name="email_address" placeholder="Your email address" required>
-          <button type="submit">Notify me</button>
-        </form>
-      </div>
-
-      <div class="notify-success" id="notify-success">
-        <p>You’re on the list.</p>
-        <small>We’ll see you at launch.</small>
-      </div>
-
-      <iframe name="kit-frame" style="display:none" aria-hidden="true" tabindex="-1"></iframe>
+      <div class="ml-embedded" data-form="rvKYWq"></div>
     </section>
   </main>
 
@@ -464,15 +461,6 @@
     <a href="mailto:hello@closereadco.com">hello@closereadco.com</a>
   </footer>
 
-  <script>
-    document.getElementById('notify-form').addEventListener('submit', function () {
-      setTimeout(function () {
-        document.getElementById('notify-form-wrap').style.display = 'none';
-        var success = document.getElementById('notify-success');
-        success.style.display = 'block';
-      }, 400);
-    });
-  </script>
 
 </body>
 </html>
