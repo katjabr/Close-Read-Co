@@ -9,9 +9,17 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 
 ## Start here every session
 0. Run `git pull origin main` before touching any file. Claude in the web app also pushes to this repo (site fixes, pages, logos), so a local copy can be out of date. Never push without pulling first. If the pull reports a conflict, stop and tell Katja instead of forcing it.
-1. Read `now.md` in the HQ repo (`/Users/tristiepurdie/Katja Brooks LLC/now.md`) for current focus
-2. Read memory at `/Users/tristiepurdie/.claude/projects/-Users-tristiepurdie-Katja-Brooks-LLC/memory/project-closereadco.md`
-3. Read `brand/brand-voice.md` for all content and copy work
+1. Read `.claude/skills/stop-slop/SKILL.md` in full. Every word you write for Katja (copy, pages, emails, notes, logs, commit messages) must pass it. No exceptions, no "I'll apply it later." Before you show or save any prose, run its Quick Checks and fix what fails. Em dashes are never allowed anywhere.
+2. Read `now.md` in the HQ repo (`/Users/tristiepurdie/Katja Brooks LLC/now.md`) for current focus
+3. Read memory at `/Users/tristiepurdie/.claude/projects/-Users-tristiepurdie-Katja-Brooks-LLC/memory/project-closereadco.md`
+4. Read `brand/brand-voice.md` for all content and copy work
+
+## Decisions Katja confirmed (12/10/2026). These override anything older.
+- **Paid boxes at launch, 03/01/2027.** Close Read & Co. is Katja's own teacher shop (not TpT). Boxes are sold through Payhip. Freebies exist only to attract buyers. Never plan a box as a giveaway.
+- **AI workshops teach box buyers to build their own boxes ("teach the teacher").** They belong to Katja Brooks LLC.
+- **Brooke Wright's AI Workshop Kit is a guide for building boxes.** Katja is a Wright Mode member, and Brooke allows members to copy and repurpose her materials. Anything taken from it must be changed to Katja's brand and voice before it is used: Close Read & Co. (or Katja Brooks LLC) name, colors, fonts and wording. The kit stays in the notes as reference. Brooke's original, unbranded files never go on closereadco.com.
+- **North Star look and model: Emily Glanker, Anti-Social Studies. Quality bar: Three Heads (threeheads.works).** Chomping at the Lit is only a place to pull examples from. Do not model the brand on it.
+- **Every type of writing, grades 6-12.** Say "argumentative," never "argument" or "argument essay." Use CCSS terms.
 
 ## What lives here
 
