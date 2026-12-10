@@ -8,6 +8,7 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 **Site:** closereadco.com (deployed via Vercel, auto-deploys from main)
 
 ## Start here every session
+0. Run `git pull origin main` before touching any file. Claude in the web app also pushes to this repo (site fixes, pages, logos), so a local copy can be out of date. Never push without pulling first. If the pull reports a conflict, stop and tell Katja instead of forcing it.
 1. Read `now.md` in the HQ repo (`/Users/tristiepurdie/Katja Brooks LLC/now.md`) for current focus
 2. Read memory at `/Users/tristiepurdie/.claude/projects/-Users-tristiepurdie-Katja-Brooks-LLC/memory/project-closereadco.md`
 3. Read `brand/brand-voice.md` for all content and copy work
