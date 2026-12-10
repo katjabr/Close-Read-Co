@@ -36,6 +36,10 @@ Before delivering prose:
 - Vague declarative ("The implications are significant")? Name the specific implication.
 - Narrator-from-a-distance ("Nobody designed this")? Put the reader in the scene.
 - Meta-joiners ("The rest of this essay...")? Delete. Let the essay move.
+- Sentence ends in ", [verb]-ing ..." (highlighting, ensuring, fostering, reflecting)? Cut the tail.
+- "Serves as," "stands as," "boasts," "features"? Use is or has.
+- Claim credited to nobody ("research shows," "experts agree")? Name the source or cut it.
+- Chatbot leftovers ("I hope this helps," "Certainly!", "Would you like...")? Delete.
 
 ## Scoring
 
@@ -296,6 +300,58 @@ Giving inanimate things human verbs. Complaints don't "become" fixes. Decisions 
 |---------|---------|
 | Lazy extremes (every, always, never, everyone, everybody, nobody) | False authority. Use specifics. |
 | All adverbs (-ly words, "really," "just," "literally," etc.) | Empty emphasis. |
+
+---
+
+# More Tells (from Wikipedia's field guide)
+
+Source: "Wikipedia:Signs of AI writing" (WikiProject AI Cleanup), summarized in our own words.
+
+## Tacked-on "-ing" endings
+
+A sentence states a fact, then glues on a fake analysis with an -ing phrase.
+
+| Pattern | Fix |
+|---------|-----|
+| "..., highlighting the importance of X" | Cut the phrase. If the point matters, give it its own sentence with evidence. |
+| "..., ensuring X" / "..., fostering X" / "..., reflecting X" / "..., contributing to X" | Same fix. |
+
+Before: "Students revise their drafts in pairs, highlighting the value of peer feedback."
+After: "Students revise their drafts in pairs."
+
+## Dodging "is" and "has"
+
+| Avoid | Use instead |
+|-------|-------------|
+| serves as, stands as, functions as, acts as | is |
+| boasts, features, offers (meaning "has") | has, includes |
+| marks a shift | changed |
+
+## Inflated importance
+
+These phrases claim something matters without showing why: a testament to, a pivotal (or crucial, key) moment, underscores its significance, highlights its importance, reflects broader trends, leaves a lasting mark, plays a vital role, shaped the conversation about. Cut them, or name the specific result.
+
+## Word list
+
+Scan for these. One may be fine. Several in one piece means rewrite.
+
+additionally (opening a sentence), align with, boasts, bolstered, crucial, enduring, enhance, fostering, garner, highlight (as a verb), interplay, intricate, meticulous, pivotal, resonate, robust, showcase, tapestry, testament, underscore (as a verb), valuable, vibrant
+
+## Claims credited to nobody
+
+| Pattern | Fix |
+|---------|-----|
+| "Experts agree," "research shows," "studies prove," "many teachers say" | Name the source, or cut the claim. |
+
+On product pages, "research-based" must name the research (for example, Graham and Perin, 2007).
+
+## Chatbot leftovers
+
+Delete before anything is saved or published: "I hope this helps," "Certainly!", "Great question," "Would you like...," "Let me know if...," "Here is a...". Also cut "Despite these challenges..." endings and "In summary" or "In conclusion" wrap-ups.
+
+## Protect Katja's voice
+
+Mixing casual and formal language is not an AI tell. The guide says people mix registers all the time. Katja's voice is a straight shooter with a twist of dude and chic, and the mix is on purpose. Never flatten it. Aim for specific, true sentences. Hiding tells comes second.
 
 ---
 
