@@ -46,8 +46,12 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 - Resources are "writing resources," never "ELA resources"
 - Never sound condescending. Never talk to teachers (or anyone) like they don't know what they're doing. Close Read & Co. makes resources for all teachers, veteran to novice. Write so a 20-year veteran feels respected and a first-year teacher feels supported, and neither feels talked down to. Teachers are the experts; resources save them time and support their students. Avoid lines like "shows you how" or "what to teach."
 - No em dashes in copy. Run Stop Slop on all prose.
-- No camera imagery. No red-pen imagery.
-- Katja's brand portrait: `brand/img/katja-portrait.png` (added 12/11/2026). An illustration in brand colors, used wherever a photo of Katja would go (About page, newsletter sign-off, workshop pages). No photos of Katja.
+- No red-pen imagery.
+- Katja's brand portraits (added 12/11/2026). Use the illustrations or the realistic portrait. No other photos.
+  - `brand/img/katja-portrait-blazer.png` (illustrated, sage blazer): workshop pages and other professional spots.
+  - `brand/img/katja-portrait-polo.png` (illustrated, sage polo): newsletter sign-off, social posts, freebie pages.
+  - `brand/img/katja-portrait-realistic.png` (realistic, sage blazer): where trust matters most, the About page and school or district workshop proposals.
+- Katja is on camera for Close Read & Co. social media reels (decided 12/11/2026).
 
 ## Git identity (check before every commit)
 ```
