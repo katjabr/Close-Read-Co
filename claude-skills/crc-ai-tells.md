@@ -1,6 +1,6 @@
 ---
 name: crc-ai-tells
-description: Detect AI writing in Close Read & Co. copy. Scans a finished piece line by line, flags every AI tell and brand slip, scores how human it sounds, and changes nothing. Use for "check for AI," "AI tells," "does this sound like AI," or before any send or publish.
+description: Detect AI writing, spelling and grammar errors in Close Read & Co. copy. Scans a finished piece line by line, flags every AI tell and brand slip, scores how human it sounds, and changes nothing. Use for "check for AI," "AI tells," "does this sound like AI," or before any send or publish.
 ---
 
 # CRC AI Tells (detector)
@@ -73,11 +73,18 @@ Adverbs doing empty work: really, very, just, truly, genuinely, simply, actually
 - Fake urgency, invented numbers, invented reviews, promises about student results.
 - Student slang used to mock students, or any profanity.
 
+### 7. Spelling and grammar
+- **Spelling:** if Python is available, run a spell checker (pip install pyspellchecker) on the visible text and review every unknown word. Names, brand terms and standards codes (Katja, CCSS, KJV, closereadco, Dudettes) are fine. Use US spelling.
+- **Grammar, read line by line:** comma splices, run-ons, subject-verb agreement, pronoun agreement, its/it's, their/there/they're, your/you're, apostrophes, dangling or misplaced modifiers, broken parallel structure, missing words, doubled words.
+- **Intentional choices are not errors:** a deliberate fragment in Katja's voice, slang from the phrase bank, or the newsletter greeting.
+- **House style:** dates as MM/DD/YYYY, "grades 6-12" with a hyphen, "Close Read & Co." with the period.
+
 ## Scoring
 
 Start at 10. Subtract:
 - 1 point per structure tell (section 3) or brand slip (section 6)
 - 0.5 per banned word, phrase, tone tell, or rhythm tell
+- 1 point per spelling or grammar error (section 7)
 - 2 points for any uncited claim, invented number, or profanity
 
 Floor at 0. Then label it:
