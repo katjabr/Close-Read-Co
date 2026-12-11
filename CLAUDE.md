@@ -18,7 +18,7 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 
 ## Decisions Katja confirmed (12/10/2026). These override anything older.
 - **Paid boxes at launch, 03/01/2027.** Close Read & Co. is Katja's own teacher shop (not TpT). Boxes are sold through Payhip. Freebies exist only to attract buyers. Never plan a box as a giveaway.
-- **AI workshops teach box buyers to build their own boxes ("teach the teacher").** They belong to Katja Brooks LLC.
+- **AI workshops teach box buyers to build their own boxes ("teach the teacher").** Changed 12/11/2026: workshops for anyone in education (teachers, schools, districts, tutors, homeschool groups, curriculum teams) belong to Close Read & Co., including versions Katja tailors for a school or district. Workshops for businesses, nonprofits and other non-education groups belong to Katja Brooks LLC. The Close Read newsletter carries an "AI in the news" section, written to teachers, that leads to the workshops.
 - **Brooke Wright's AI Workshop Kit is a guide for building boxes.** Katja is a Wright Mode member, and Brooke allows members to copy and repurpose her materials. Anything taken from it must be changed to Katja's brand and voice before it is used: Close Read & Co. (or Katja Brooks LLC) name, colors, fonts and wording. The kit stays in the notes as reference. Brooke's original, unbranded files never go on closereadco.com.
 - **North Star look and model: Emily Glanker, Anti-Social Studies. Quality bar: Three Heads (threeheads.works).** Chomping at the Lit is only a place to pull examples from. Do not model the brand on it.
 - **Every type of writing, grades 6-12.** Say "argumentative," never "argument" or "argument essay." Use CCSS terms.
