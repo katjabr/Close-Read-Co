@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>You're confirmed | Close Read &amp; Co.</title>
+  <meta name="description" content="Your Close Read &amp; Co. sign-up is confirmed. The Writing Roadmap is on its way to your inbox.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="/brand/logos/C-favicon-32.svg">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FKT80KP9FQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FKT80KP9FQ');
+  </script>
+  <style>
+    @font-face {
+      font-family: 'Fraunces';
+      font-style: normal;
+      font-weight: 400 600;
+      font-display: swap;
+      src: url(/brand/fonts/fraunces-normal-latin.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'Work Sans';
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: swap;
+      src: url(/brand/fonts/work-sans-latin.woff2) format('woff2');
+    }
+
+    :root {
+      --paper: #FDFAF6;
+      --white: #FFFFFF;
+      --ink: #262525;
+      --terracotta: #B5573F;
+      --sage: #56654F;
+      --warm-gray: #DDDCD4;
+      --font-display: "Fraunces", Georgia, serif;
+      --font-body: "Work Sans", Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font: 400 16px/26px var(--font-body);
+      min-height: 100vh;
+    }
+
+    header {
+      border-bottom: 1px solid var(--warm-gray);
+      padding: 20px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .wordmark {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font: 600 22px/1 var(--font-display);
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .wordmark svg { flex-shrink: 0; }
+    .wordmark span { color: var(--terracotta); }
+
+    nav a {
+      font: 600 13px/1 var(--font-body);
+      color: var(--ink);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-left: 28px;
+      opacity: 0.6;
+    }
+
+    nav a:hover { opacity: 1; color: var(--terracotta); }
+    nav a.active { opacity: 1; color: var(--terracotta); }
+
+    /* ---- Hero ---- */
+    .hero {
+      max-width: 680px;
+      margin: 72px auto 56px;
+      padding: 0 32px;
+    }
+
+    .section-label {
+      font: 700 11px/1 var(--font-body);
+      color: var(--terracotta);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font: 400 42px/50px var(--font-display);
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font: 400 18px/30px var(--font-body);
+      color: var(--ink);
+      opacity: 0.65;
+      max-width: 520px;
+    }
+
+    /* ---- Resource grid ---- */
+    .resource-grid {
+      max-width: 680px;
+      margin: 0 auto 72px;
+      padding: 0 32px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .resource-card {
+      background: var(--paper);
+      border: 1px solid var(--warm-gray);
+      border-radius: 8px;
+      padding: 28px 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .resource-card .card-preview {
+      background: var(--paper);
+      border: 1px solid var(--warm-gray);
+      border-radius: 4px;
+      height: 120px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    /* Mini bingo preview */
+    .mini-bingo {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 2px;
+      width: 110px;
+    }
+
+    .mini-bingo .col-head {
+      font: 700 9px/1 var(--font-display);
+      text-align: center;
+      padding: 2px 0;
+    }
+
+    .mini-bingo .col-head:nth-child(odd)  { color: var(--terracotta); }
+    .mini-bingo .col-head:nth-child(even) { color: var(--sage); }
+
+    .mini-bingo .cell {
+      background: var(--paper);
+      border: 1px solid var(--warm-gray);
+      height: 14px;
+      border-radius: 1px;
+    }
+
+    .mini-bingo .cell.free {
+      background: var(--warm-gray);
+    }
+
+    .card-tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      font: 700 10px/1 var(--font-body);
+      color: var(--sage);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: rgba(86, 101, 79, 0.1);
+      padding: 4px 8px;
+      border-radius: 999px;
+    }
+
+    .resource-card h2 {
+      font: 400 22px/28px var(--font-display);
+      color: var(--ink);
+    }
+
+    .resource-card p {
+      font: 400 14px/22px var(--font-body);
+      color: var(--ink);
+      opacity: 0.65;
+    }
+
+    .btn-resource {
+      display: inline-block;
+      background: var(--terracotta);
+      color: var(--white);
+      font: 600 14px/1 var(--font-body);
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 6px;
+      margin-top: 4px;
+      align-self: flex-start;
+      transition: background 0.15s;
+    }
+
+    .btn-resource:hover { background: var(--sage); }
+
+    /* ---- Featured Roadmap card ---- */
+    .resource-card.featured {
+      grid-column: 1 / -1;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 28px;
+      border-color: var(--terracotta);
+    }
+    .featured .roadmap-preview {
+      flex: 0 0 180px;
+      align-self: flex-start;
+      width: 180px;
+      height: auto;
+      border: 1px solid var(--warm-gray);
+      box-shadow: 0 6px 18px rgba(38, 37, 37, 0.14);
+      transform: rotate(-2deg);
+    }
+    .featured .featured-body { flex: 1 1 260px; display: flex; flex-direction: column; gap: 12px; }
+    .featured .tag.hot { color: var(--terracotta); background: rgba(181, 87, 63, 0.1); }
+    .rm-form { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
+    .rm-form input[type="email"] {
+      flex: 1 1 200px;
+      padding: 11px 16px;
+      border: 1px solid var(--warm-gray);
+      border-radius: 6px;
+      font: 400 14px/1 var(--font-body);
+      color: var(--ink);
+      background: var(--paper);
+    }
+    .rm-form input[type="email"]:focus { outline: 2px solid var(--sage); outline-offset: 1px; }
+    .rm-form button {
+      background: var(--terracotta);
+      color: var(--paper);
+      font: 600 14px/1 var(--font-body);
+      border: none;
+      padding: 12px 22px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .rm-form button:hover { background: var(--ink); }
+    .resource-card .rm-success { display: none; font: 400 18px/28px var(--font-display); color: var(--sage); opacity: 1; }
+    .resource-card .rm-error { display: none; font: 400 14px/22px var(--font-body); color: var(--ink); opacity: 1; }
+
+    /* ---- Coming soon card ---- */
+    .resource-card.coming {
+      opacity: 0.5;
+      pointer-events: none;
+    }
+
+    .resource-card.coming .card-preview {
+      background: var(--warm-gray);
+    }
+
+    .coming-label {
+      font: 700 11px/1 var(--font-body);
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      opacity: 0.5;
+      margin-top: auto;
+    }
+
+    /* ---- Notify strip ---- */
+    .notify-strip {
+      background: var(--sage);
+      padding: 48px 32px;
+      text-align: center;
+    }
+
+    .notify-strip h2 {
+      font: 400 28px/36px var(--font-display);
+      color: var(--paper);
+      margin-bottom: 10px;
+    }
+
+    .notify-strip p {
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      font: 400 15px/24px var(--font-body);
+      color: var(--paper);
+      margin-bottom: 24px;
+    }
+
+    .notify-strip form {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 440px;
+      margin: 0 auto;
+    }
+
+    .notify-strip input[type="email"] {
+      flex: 1 1 200px;
+      padding: 11px 16px;
+      border: none;
+      border-radius: 6px;
+      font: 400 14px/1 var(--font-body);
+      color: var(--ink);
+      background: var(--paper);
+      outline: none;
+    }
+
+    .notify-strip button {
+      background: var(--terracotta);
+      color: var(--paper);
+      font: 600 14px/1 var(--font-body);
+      border: none;
+      padding: 11px 22px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    .notify-strip button:hover { background: var(--ink); }
+
+    .notify-success { display: none; color: var(--paper); font: 400 20px/30px var(--font-display); max-width: 520px; margin: 0 auto; }
+    .notify-error { display: none; color: var(--paper); font: 400 15px/24px var(--font-body); margin-top: 12px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+    footer {
+      border-top: 1px solid var(--warm-gray);
+      padding: 28px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    footer p, footer a {
+      font: 400 13px/1 var(--font-body);
+      color: var(--ink);
+      opacity: 0.45;
+      text-decoration: none;
+    }
+
+    footer a:hover { opacity: 0.9; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 32px; line-height: 40px; }
+      header { flex-direction: column; align-items: flex-start; gap: 12px; }
+      footer { flex-direction: column; align-items: flex-start; }
+      nav a { margin-left: 0; margin-right: 20px; }
+    }
+  
+    .confirm { max-width: 640px; margin: 0 auto; padding: 72px 24px 96px; text-align: center; }
+    .confirm h1 { font: 600 40px/1.15 var(--font-display); margin-bottom: 20px; }
+    @media (max-width: 600px) { .confirm h1 { font-size: 32px; } }
+    .confirm p { font-size: 18px; line-height: 1.65; margin: 0 auto 18px; max-width: 520px; }
+    .confirm .signoff { display: flex; align-items: center; gap: 14px; width: fit-content; margin: 30px auto 0; text-align: left; }
+    .confirm .signoff img { width: 72px; height: 72px; border-radius: 50%; }
+    .confirm .signoff strong { display: block; font-family: var(--font-display, 'Fraunces', Georgia, serif); font-size: 22px; font-weight: 600; }
+    .confirm .signoff span { font-size: 14px; color: #56654F; }
+    .confirm .btn-confirm { display: inline-block; background: #B5573F; color: #FDFAF6; text-decoration: none; font-weight: 600; padding: 14px 24px; border-radius: 4px; margin: 10px 0 8px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a class="wordmark" href="/">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M0.64 16.32C0.64 12.79 3.34 10.21 7.04 10.21C10.74 10.21 13.44 12.79 13.44 16.32C13.44 19.7 10.57 22.43 7.04 22.43C3.51 22.43 0.64 19.7 0.64 16.32ZM18.56 16.32C18.56 12.79 21.26 10.21 24.96 10.21C28.66 10.21 31.36 12.79 31.36 16.32C31.36 19.7 28.49 22.43 24.96 22.43C21.43 22.43 18.56 19.7 18.56 16.32Z" fill="none" stroke="#262525" stroke-width="1.98"/><path d="M12.41 12.99C13.99 10.19 18.01 10.19 19.59 12.99" fill="none" stroke="#262525" stroke-width="1.98" stroke-linecap="round"/><path d="M1.39 13.39h-2.18M30.61 13.39h2.18" fill="none" stroke="#262525" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Close Read <span>&amp;</span> Co.
+    </a>
+    <nav>
+      <a href="/#what">What we build</a>
+      <a href="/free.html">Free resources</a>
+      <a href="/shop.html">Shop</a>
+      <a href="/#blog">Blog</a>
+      <a href="/about.html">About</a>
+      <a href="/#notify">Get notified</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="confirm">
+      <p class="section-label">You're confirmed</p>
+      <h1>Thank you! You've signed up for the tea.</h1>
+      <p>Your Writing Roadmap is on its way. Look for "Your Writing Roadmap is here." in your inbox in the next few minutes. Not there? Check Promotions or Spam, then drag it to Primary so nothing from us gets lost.</p>
+      <p>Every other Sunday, The Close Read brings you a warm-up for Monday, AI news worth knowing, and something fun.</p>
+      <a class="btn-confirm" href="/resources/holiday-movie-bingo.pdf">Print Holiday Movie BINGO while you wait</a>
+      <div class="signoff">
+        <img src="/brand/img/katja-portrait-polo.png" alt="Illustration of Katja holding a cup of tea">
+        <div><strong>Katja</strong><span>Close Read &amp; Co.</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Close Read &amp; Co.</p>
+    <a href="mailto:hello@closereadco.com">hello@closereadco.com</a>
+    <div class="social" style="display:flex;flex-wrap:wrap;gap:16px">
+      <a href="https://www.instagram.com/closereadco/" target="_blank" rel="noopener me">Instagram</a>
+      <a href="https://www.tiktok.com/@closereadco" target="_blank" rel="noopener me">TikTok</a>
+      <a href="https://www.pinterest.com/CloseReadandCo/" target="_blank" rel="noopener me">Pinterest</a>
+      <a href="https://www.youtube.com/channel/UCDH2VnAaQOGXdety_RaVG7Q" target="_blank" rel="noopener me">YouTube</a>
+      <a href="https://www.facebook.com/CloseReadandCo" target="_blank" rel="noopener me">Facebook</a>
+    </div>
+  </footer>
+
+</body>
+</html>
