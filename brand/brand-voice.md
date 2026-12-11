@@ -79,6 +79,15 @@ Lead with what's real and useful. Start where the teacher already is — overwhe
 
 ---
 
+## Community (core value, added 12/11/2026)
+Katja ran her classroom as a community. Each year opened with "The War of the Wall" by Toni Cade Bambara and a community-building project: every student colored a patch, and Katja had the patches sewn into one class quilt (or made into a collage). Close Read & Co. carries that same spirit, so community should be seen and heard in everything we make.
+
+- **In the classroom:** every writing box includes at least one piece the whole class builds together, so students write for each other, not only for the teacher.
+- **In the newsletter:** teachers are part of the conversation. Invite replies, and share what readers send (with permission) in a "From your fellow teachers" spot.
+- **In the voice:** "we" and "our classrooms" over "you should." Teachers are peers in the room, never an audience being lectured.
+
+---
+
 ## The faith element
 Every Close Read & Co. writing box includes a Bible verse. This reflects who we are. It is chosen with intention, placed consistently, and not explained away. It is not decorative — it is a statement about the values behind the work.
 
