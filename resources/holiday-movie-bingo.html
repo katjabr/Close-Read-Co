@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Holiday Movie BINGO | Close Read &amp; Co.</title>
+  <style>
+    @font-face {
+      font-family: 'Fraunces';
+      font-style: normal;
+      font-weight: 400 600;
+      font-display: swap;
+      src: url(/brand/fonts/fraunces-normal-latin.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'Work Sans';
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: swap;
+      src: url(/brand/fonts/work-sans-latin.woff2) format('woff2');
+    }
+
+    :root {
+      --ink: #262525;
+      --terracotta: #B5573F;
+      --sage: #56654F;
+      --warm-gray: #DDDCD4;
+      --white: #FFFFFF;
+      --font-display: "Fraunces", Georgia, serif;
+      --font-body: "Work Sans", Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--white);
+      color: var(--ink);
+      font: 400 13px/20px var(--font-body);
+      padding: 32px 36px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    /* ---- Student header ---- */
+    .fields {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 22px;
+    }
+
+    .field {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+      font: 400 12px/1 var(--font-body);
+    }
+
+    .field label { white-space: nowrap; }
+
+    .field .line {
+      flex: 1;
+      border-bottom: 1px solid var(--ink);
+      min-width: 120px;
+      height: 14px;
+    }
+
+    .field.short .line { min-width: 56px; }
+
+    /* ---- Title ---- */
+    .bingo-title {
+      text-align: center;
+      font: 600 52px/1 var(--font-display);
+      letter-spacing: 0.18em;
+      margin-bottom: 4px;
+    }
+
+    .bingo-title .tc  { color: var(--terracotta); }
+    .bingo-title .ink { color: var(--ink); }
+
+    .bingo-sub {
+      text-align: center;
+      font: 400 11px/1 var(--font-body);
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--ink);
+      opacity: 0.45;
+      margin-bottom: 20px;
+    }
+
+    /* ---- Grid ---- */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 24px;
+      table-layout: fixed;
+    }
+
+    thead th {
+      font: 600 26px/1 var(--font-display);
+      text-align: center;
+      padding: 8px 4px;
+      border: 1.5px solid var(--ink);
+      width: 20%;
+    }
+
+    thead th:nth-child(odd)  { color: var(--terracotta); }
+    thead th:nth-child(even) { color: var(--sage); }
+
+    tbody td {
+      border: 1.5px solid var(--ink);
+      padding: 10px 8px;
+      text-align: center;
+      vertical-align: middle;
+      font: 400 11.5px/17px var(--font-body);
+      height: 108px; vertical-align: top; padding-top: 8px;
+    }
+
+    tbody td.free {
+      background: var(--warm-gray);
+      font: 700 11.5px/17px var(--font-body);
+    }
+
+    /* ---- Instructions ---- */
+    .instructions {
+      margin-bottom: 20px;
+    }
+
+    .instructions h2 {
+      font: 600 14px/1 var(--font-display);
+      margin-bottom: 10px;
+    }
+
+    .instructions ol {
+      padding-left: 18px;
+    }
+
+    .instructions li {
+      font: 400 12px/20px var(--font-body);
+      margin-bottom: 3px;
+    }
+
+    /* ---- Footer ---- */
+    .footer {
+      text-align: right;
+      font: 400 10px/1 var(--font-body);
+      color: var(--terracotta);
+      opacity: 0.55;
+      margin-top: 12px;
+    }
+
+    /* ---- Teacher page ---- */
+    .page-break {
+      page-break-before: always;
+      padding-top: 36px;
+    }
+
+    .teacher h2 {
+      font: 600 22px/1 var(--font-display);
+      color: var(--terracotta);
+      margin-bottom: 20px;
+    }
+
+    .teacher h3 {
+      font: 700 11px/1 var(--font-body);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin: 20px 0 8px;
+    }
+
+    .teacher ul {
+      padding-left: 18px;
+    }
+
+    .teacher li {
+      font: 400 13px/22px var(--font-body);
+      margin-bottom: 3px;
+    }
+
+    @media print {
+      body { padding: 18px 20px; font-size: 12px; }
+      .page-break { page-break-before: always; }
+    }
+    .tip{font:400 11.5px/18px var(--font-body);margin-bottom:16px;}
+  .footer{font:400 10px/1 var(--font-body);text-align:center;color:var(--sage);margin-top:8px;}
+  .teacher p{font:400 13px/22px var(--font-body);margin-bottom:10px;}
+</style>
+</head>
+<body>
+  <div class="fields">
+    <div class="field" style="flex:2"><label>Name:</label><div class="line"></div></div>
+    <div class="field" style="flex:2"><label>Movie:</label><div class="line"></div></div>
+  </div>
+  <h1 class="bingo-title"><span class="tc">B</span><span class="ink">I</span><span class="tc">N</span><span class="ink">G</span><span class="tc">O</span></h1>
+  <p class="bingo-sub">Holiday Movie Edition: Spot the Story Move</p>
+  <table>
+    <thead><tr><th>B</th><th>I</th><th>N</th><th>G</th><th>O</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>A narrator talks to the audience</td>
+        <td>A flashback</td>
+        <td>Foreshadowing: a hint of what comes later</td>
+        <td>A plot twist</td>
+        <td>A character changes their mind</td>
+      </tr>
+      <tr>
+        <td>Dialogue reveals a secret</td>
+        <td>A time skip ("Later that night...")</td>
+        <td>The setting shapes the plot (snow, storms, stuck somewhere)</td>
+        <td>A sensory detail you can almost smell or taste</td>
+        <td>Someone explains a plan, step by step</td>
+      </tr>
+      <tr>
+        <td>The plan backfires</td>
+        <td>A ticking clock or deadline</td>
+        <td class="free">FREE SPACE: Press play. Snacks count.</td>
+        <td>Dramatic irony: you know something a character doesn't</td>
+        <td>A comic relief character</td>
+      </tr>
+      <tr>
+        <td>A mentor gives advice</td>
+        <td>Internal conflict: a character torn between two choices</td>
+        <td>Character vs. nature</td>
+        <td>A symbol: an object that means more than itself</td>
+        <td>A misunderstanding drives the plot</td>
+      </tr>
+      <tr>
+        <td>Setup early, payoff late</td>
+        <td>The pacing slows down for a big moment</td>
+        <td>A character comes home</td>
+        <td>The ending echoes the beginning</td>
+        <td>A reflective ending: someone says what they learned</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="instructions">
+    <h2>How to play</h2>
+    <ol>
+      <li>Pick any holiday or winter movie. Play alone, with family, or with a whole couch full of people.</li>
+      <li>When you spot a story move, mark the square and jot the moment in a few words.</li>
+      <li>Five in a row, column or diagonal wins. Black out the card for bragging rights.</li>
+    </ol>
+  </div>
+  <p class="footer">Close Read &amp; Co. | closereadco.com</p>
+
+  <div class="page-break"><div class="teacher">
+    <h2>For Teachers</h2>
+    <h3>Back in January</h3>
+    <ul>
+      <li>Ask students to bring a card from break, or play a short film clip in class and mark squares together.</li>
+      <li>Have each student pick one square and write a paragraph on how the movie used that move and why it worked.</li>
+      <li>Swap the movie for a novel or short story your class is reading. The squares still work.</li>
+    </ul>
+    <h3>Standards</h3>
+    <ul>
+      <li>Narrative writing (CCSS W.3): narrator, dialogue, pacing, description, sensory language, event sequence, transitions that signal shifts in time and setting, and a conclusion that reflects on what happened.</li>
+      <li>Reading literature (CCSS RL.3 and RL.5): how plot events unfold, how characters respond or change, and how an author structures a story.</li>
+    </ul>
+    <h3>Notes</h3>
+    <ul>
+      <li>Any movie works, including ones that have nothing to do with a holiday.</li>
+      <li>The hardest squares for most students: dramatic irony, symbol, and setup early, payoff late. They make good conference starters.</li>
+    </ul>
+    <p class="footer" style="margin-top:48px;">Close Read &amp; Co. | closereadco.com</p>
+  </div></div>
+</body>
+</html>
