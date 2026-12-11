@@ -122,6 +122,17 @@ Every Close Read & Co. writing box includes a Bible verse. This reflects who we 
 - Clock that tea: notice this truth.
 - "Pour the tea" is not slang. It means making a drink.
 
+**Student slang (from Katja's high school students, 12/11/2026)**
+Current slang that helps teachers stay in the know and build rapport with students. Use on student-facing pages, in examples and as an occasional newsletter wink. Meanings are the students' own. Use sparingly, and never to mock students.
+- I'm irra: I'm about to get mad.
+- On the bros: I promise, I swear. Students use it like "on gosh" so they don't take God's name in vain.
+- Period: end of discussion, I mean it. Example: "She's the best teacher, period."
+- Megash: oh my gosh, what's happening?!
+- Tea: that looks good. (Students' meaning. The brand's own "The tea: here's the info" opener above still stands for teacher copy.)
+- Teas: that's impressive.
+- Ate: you did good. Example: "Your thesis ate."
+- LMBO: laugh my butt off.
+
 **Section headings with a little swagger**
 - The Map Key, The Legend, Read the Map, The Lay of the Land (used on the Roadmap), Find Your Grade.
 
