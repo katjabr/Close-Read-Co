@@ -14,6 +14,8 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 3. Read memory at `/Users/tristiepurdie/.claude/projects/-Users-tristiepurdie-Katja-Brooks-LLC/memory/project-closereadco.md`
 4. Read `brand/brand-voice.md` for all content and copy work
 
+**Ideas for later:** Katja parks ideas she isn't ready to act on in the Idea Parking Lot Google Doc (Close Read & Co Drive folder): https://docs.google.com/document/d/1ituijfjNTw40UvT7ME9K_1T7M4vhWYujM5DdTxtG9VU/edit. When she shares a new idea, add it there with the date (MM/DD/YYYY). Never put ideas in this repo; everything here is public.
+
 ## Decisions Katja confirmed (12/10/2026). These override anything older.
 - **Paid boxes at launch, 03/01/2027.** Close Read & Co. is Katja's own teacher shop (not TpT). Boxes are sold through Payhip. Freebies exist only to attract buyers. Never plan a box as a giveaway.
 - **AI workshops teach box buyers to build their own boxes ("teach the teacher").** They belong to Katja Brooks LLC.
