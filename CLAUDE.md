@@ -42,6 +42,7 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 - Colors: paper cream `#FDFAF6`, terracotta `#B5573F`, warm gray `#DDDCD4`, deep sage `#56654F`, ink `#262525`
 - Fonts: Fraunces (headings), Work Sans (body)
 - Resources are "writing resources," never "ELA resources"
+- Never sound condescending. Never talk to teachers (or anyone) like they don't know what they're doing. Close Read & Co. makes resources for all teachers, veteran to novice. Write so a 20-year veteran feels respected and a first-year teacher feels supported, and neither feels talked down to. Teachers are the experts; resources save them time and support their students. Avoid lines like "shows you how" or "what to teach."
 - No em dashes in copy. Run Stop Slop on all prose.
 - No camera imagery. No red-pen imagery.
 
