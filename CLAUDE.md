@@ -48,7 +48,7 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 - No em dashes in copy. Run Stop Slop on all prose.
 - No red-pen imagery.
 - Katja's brand portraits (added 12/11/2026). Use the illustrations or the realistic portrait. No other photos.
-  - `brand/img/katja-portrait-blazer.png` (illustrated, sage blazer): workshop pages and other professional spots.
+  - `brand/img/katja-portrait-blazer.png` (illustrated, sage blazer): welcome emails, workshop pages and other professional spots.
   - `brand/img/katja-portrait-polo.png` (illustrated, sage polo): newsletter sign-off, social posts, freebie pages.
   - `brand/img/katja-portrait-realistic.png` (realistic, sage blazer): where trust matters most, the About page and school or district workshop proposals.
 - Katja is on camera for Close Read & Co. social media reels (decided 12/11/2026).
