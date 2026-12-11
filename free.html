@@ -123,7 +123,7 @@
     }
 
     .resource-card {
-      background: var(--white);
+      background: var(--paper);
       border: 1px solid var(--warm-gray);
       border-radius: 8px;
       padding: 28px 28px 24px;
@@ -161,7 +161,7 @@
     .mini-bingo .col-head:nth-child(even) { color: var(--sage); }
 
     .mini-bingo .cell {
-      background: var(--white);
+      background: var(--paper);
       border: 1px solid var(--warm-gray);
       height: 14px;
       border-radius: 1px;
@@ -212,6 +212,50 @@
     }
 
     .btn-resource:hover { background: var(--sage); }
+
+    /* ---- Featured Roadmap card ---- */
+    .resource-card.featured {
+      grid-column: 1 / -1;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 28px;
+      border-color: var(--terracotta);
+    }
+    .featured .roadmap-preview {
+      flex: 0 0 180px;
+      align-self: flex-start;
+      width: 180px;
+      height: auto;
+      border: 1px solid var(--warm-gray);
+      box-shadow: 0 6px 18px rgba(38, 37, 37, 0.14);
+      transform: rotate(-2deg);
+    }
+    .featured .featured-body { flex: 1 1 260px; display: flex; flex-direction: column; gap: 12px; }
+    .featured .tag.hot { color: var(--terracotta); background: rgba(181, 87, 63, 0.1); }
+    .rm-form { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
+    .rm-form input[type="email"] {
+      flex: 1 1 200px;
+      padding: 11px 16px;
+      border: 1px solid var(--warm-gray);
+      border-radius: 6px;
+      font: 400 14px/1 var(--font-body);
+      color: var(--ink);
+      background: var(--paper);
+    }
+    .rm-form input[type="email"]:focus { outline: 2px solid var(--sage); outline-offset: 1px; }
+    .rm-form button {
+      background: var(--terracotta);
+      color: var(--paper);
+      font: 600 14px/1 var(--font-body);
+      border: none;
+      padding: 12px 22px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .rm-form button:hover { background: var(--ink); }
+    .resource-card .rm-success { display: none; font: 400 18px/28px var(--font-display); color: var(--sage); opacity: 1; }
+    .resource-card .rm-error { display: none; font: 400 14px/22px var(--font-body); color: var(--ink); opacity: 1; }
 
     /* ---- Coming soon card ---- */
     .resource-card.coming {
@@ -348,10 +392,52 @@
     <div class="hero">
       <p class="section-label">Free for your classroom</p>
       <h1>Take it. Use it today.</h1>
-      <p>No sign-up required. Everything here is free and ready to print. More resources coming as we build toward launch.</p>
+      <p>Free writing resources for grades 6-12. Bingo prints right away. The Writing Roadmap comes straight to your inbox.</p>
     </div>
 
     <div class="resource-grid">
+
+      <!-- Featured: Writing Roadmap (sign-up) -->
+      <div class="resource-card featured" id="roadmap">
+        <img class="roadmap-preview" src="/brand/img/roadmap-grade6-preview.png" alt="Grade 6 page of The Writing Roadmap, showing the argumentative, informative, narrative, research and text-based writing standards" width="180" height="233">
+        <div class="featured-body">
+          <div class="card-tags">
+            <span class="tag hot">Free with your email</span>
+            <span class="tag">Grades 6-12</span>
+            <span class="tag">CCSS</span>
+          </div>
+          <h2>The Writing Roadmap</h2>
+          <p>The CCSS writing standards, grade by grade, on six printable pages. Drop your email and we'll send it to your inbox, along with the next free resource.</p>
+        <form id="roadmap-form" class="rm-form" action="https://assets.mailerlite.com/jsonp/2859734/forms/206433528170153806/subscribe" method="post">
+          <label for="rm-email" class="sr-only">Email address</label>
+          <input type="email" id="rm-email" name="fields[email]" placeholder="Your email" autocomplete="email" required>
+          <input type="hidden" name="ml-submit" value="1">
+          <input type="hidden" name="anticsrf" value="true">
+          <button type="submit" aria-label="Send me the free Writing Roadmap">Hand it over</button>
+        </form>
+        <p class="rm-success" id="roadmap-success" role="status">You're in. Check your inbox and click the confirm link, and the Roadmap will follow.</p>
+        <p class="rm-error" id="roadmap-error" role="alert">That didn't go through. Please try again in a minute.</p>
+        <script>
+          (function () {
+            var form = document.getElementById('roadmap-form');
+            form.addEventListener('submit', function (e) {
+              e.preventDefault();
+              var err = document.getElementById('roadmap-error');
+              err.style.display = 'none';
+              fetch(form.action, { method: 'POST', body: new FormData(form) })
+                .then(function (r) { return r.json(); })
+                .then(function (d) {
+                  if (d && d.success) {
+                    form.style.display = 'none';
+                    document.getElementById('roadmap-success').style.display = 'block';
+                  } else { err.style.display = 'block'; }
+                })
+                .catch(function () { err.style.display = 'block'; });
+            });
+          })();
+        </script>
+        </div>
+      </div>
 
       <!-- Resource 1: Writing Bingo -->
       <div class="resource-card">
@@ -371,7 +457,7 @@
         </div>
         <div class="card-tags">
           <span class="tag">Writing</span>
-          <span class="tag">Grades 6&ndash;12</span>
+          <span class="tag">Grades 6-12</span>
           <span class="tag">Print &amp; go</span>
         </div>
         <h2>Writing Skills Bingo</h2>
@@ -386,46 +472,12 @@
           <span class="tag">Coming soon</span>
         </div>
         <h2>More coming</h2>
-        <p>Get notified when the next free resource drops.</p>
+        <p>More free resources are on the way. Roadmap sign-ups hear about them first.</p>
         <span class="coming-label">Coming before launch</span>
       </div>
 
     </div>
   </main>
-
-  <!-- Email strip -->
-  <div class="notify-strip">
-    <h2>Get the free Writing Roadmap.</h2>
-    <p>The CCSS writing standards, grade by grade, 6-12, on six printable pages. Drop your email and we'll send it to your inbox, along with the next free resource.</p>
-    <form id="roadmap-form" action="https://assets.mailerlite.com/jsonp/2859734/forms/206433528170153806/subscribe" method="post">
-      <label for="rm-email" class="sr-only">Email address</label>
-      <input type="email" id="rm-email" name="fields[email]" placeholder="Your email" autocomplete="email" required>
-      <input type="hidden" name="ml-submit" value="1">
-      <input type="hidden" name="anticsrf" value="true">
-      <button type="submit" aria-label="Send me the free Writing Roadmap">Hand it over</button>
-    </form>
-    <p class="notify-success" id="roadmap-success" role="status">You're in. Check your inbox and click the confirm link, and the Roadmap will follow.</p>
-    <p class="notify-error" id="roadmap-error" role="alert">That didn't go through. Please try again in a minute.</p>
-    <script>
-      (function () {
-        var form = document.getElementById('roadmap-form');
-        form.addEventListener('submit', function (e) {
-          e.preventDefault();
-          var err = document.getElementById('roadmap-error');
-          err.style.display = 'none';
-          fetch(form.action, { method: 'POST', body: new FormData(form) })
-            .then(function (r) { return r.json(); })
-            .then(function (d) {
-              if (d && d.success) {
-                form.style.display = 'none';
-                document.getElementById('roadmap-success').style.display = 'block';
-              } else { err.style.display = 'block'; }
-            })
-            .catch(function () { err.style.display = 'block'; });
-        });
-      })();
-    </script>
-  </div>
 
   <footer>
     <p>&copy; 2026 Close Read &amp; Co.</p>
