@@ -1,25 +1,25 @@
-# Close Read & Co. — Brand Voice
+# Close Read & Co. Brand Voice
 
 ## The core truth
-I am a teacher at heart and in craft. Writing is a skill, and every student can build it — with explicit instruction, real practice, and a teacher who believes that.
+I am a teacher at heart and in craft. Writing is a skill, and every student can build it with explicit instruction, real practice, and a teacher who believes that.
 
 That's it. That's the whole brand. Everything else flows from this.
 
 ## Who we are
-Close Read & Co. builds done-for-you writing systems for grades 6–12. No wasted prep time. No vague prompts hoping students figure it out. Explicit instruction that gets students writing — by hand, one skill at a time.
+Close Read & Co. builds done-for-you writing systems for grades 6-12. No wasted prep time. No vague prompts hoping students figure it out. Explicit instruction that gets students writing by hand, one skill at a time.
 
 ## Positioning statements
 - **"Build the writer before you build the essay."** The student comes first. The product is scaffolded instruction that builds writer identity and skill.
-- **"Every writer starts on paper."** No devices on the student end. Hand-writing is not old-fashioned — it is intentional.
+- **"Every writer starts on paper."** No devices on the student end. Hand-writing is not old-fashioned. It is intentional.
 
 ## Who we serve
-Teachers who know writing matters but feel like they're teaching it without a net. English teachers, language arts teachers, writing workshop teachers in grades 6–12. They want something they can trust and hand to students Monday morning.
+Teachers who know writing matters but feel like they're teaching it without a net. English teachers, language arts teachers, writing workshop teachers in grades 6-12. They want something they can trust and hand to students Monday morning.
 
 ## How we want teachers to feel
-**Capable and relieved.** Not just inspired to try something new — actually ready to open the box and teach. And relieved that someone finally built the thing they've been making themselves for ten years.
+**Capable and relieved.** Not just inspired to try something new, but ready to open the box and teach. And relieved that someone finally built the thing they've been making themselves for ten years.
 
 ## Voice in one line
-Direct, warm, and built on expertise — no fluff, no hedging, no performing.
+Direct, warm, and built on expertise. No fluff, no hedging, no performing.
 
 ---
 
@@ -41,7 +41,7 @@ Direct, warm, and built on expertise — no fluff, no hedging, no performing.
 ## Voice in practice
 
 ### How we open copy
-Lead with what's real and useful. Start where the teacher already is — overwhelmed, grading stacks of hollow paragraphs, running out of time. No big-claim hooks. No "most teachers are doing this wrong."
+Lead with what's real and useful. Start where the teacher already is: overwhelmed, grading stacks of hollow paragraphs, running out of time. No big-claim hooks. No "most teachers are doing this wrong."
 
 > Writing instruction does not have to be this hard. It just has to be explicit.
 
@@ -55,10 +55,10 @@ Lead with what's real and useful. Start where the teacher already is — overwhe
 
 ### What we say
 - "Argumentative writing," never "argument essay"
-- "Print-based, completed by hand" — not "unplugged" or "analog"
-- "Explicit instruction" — not "engaging activities" or "fun lessons"
-- "Grading suite" — not "assessment bundle"
-- "Writing box" — not "unit" or "bundle"
+- "Print-based, completed by hand," not "unplugged" or "analog"
+- "Explicit instruction," not "engaging activities" or "fun lessons"
+- "Grading suite," not "assessment bundle"
+- "Writing box," not "unit" or "bundle"
 
 ### What we never say
 - "Game-changing" or "revolutionary"
@@ -71,7 +71,7 @@ Lead with what's real and useful. Start where the teacher already is — overwhe
 
 ## The pedagogy behind the voice
 
-**Growth mindset.** Writing is a skill that grows with practice, feedback, and revision. Every CRC product reflects this. We never frame struggle as failure — we frame it as the next step in growth. The language in rubrics, feedback banks, and peer review guides should reflect this.
+**Growth mindset.** Writing is a skill that grows with practice, feedback, and revision. Every CRC product reflects this. We never frame struggle as failure. We frame it as the next step in growth. The language in rubrics, feedback banks, and peer review guides should reflect this.
 
 **Explicit instruction.** Students do not learn to write by being told to write. They learn from models, scaffolds, explicit practice, and structured feedback. The box is the scaffold.
 
@@ -89,7 +89,7 @@ Katja ran her classroom as a community. Each year opened with "The War of the Wa
 ---
 
 ## The faith element
-Every Close Read & Co. writing box includes a Bible verse. This reflects who we are. It is chosen with intention, placed consistently, and not explained away. It is not decorative — it is a statement about the values behind the work.
+Every Close Read & Co. writing box includes a Bible verse. This reflects who we are. It is chosen with intention, placed consistently, and not explained away. It is not decorative. It is a statement about the values behind the work.
 
 ---
 
@@ -98,7 +98,7 @@ Every Close Read & Co. writing box includes a Bible verse. This reflects who we 
 
 ---
 
-## Stop Slop — always apply
+## Stop Slop: always apply
 - No adverbs modifying verbs or adjectives
 - No em dashes
 - No throat-clearing openers ("In today's world...", "As a teacher...")
@@ -112,7 +112,7 @@ Every Close Read & Co. writing box includes a Bible verse. This reflects who we 
 ## Related
 - Brand colors and tokens: `tokens.css`, `tokens.json`
 - Logos: `logos/`
-- CRC product scope rules: memory — project-closereadco
+- CRC product scope rules: memory, project-closereadco
 
 ## Phrase bank (added 12/10/2026)
 
