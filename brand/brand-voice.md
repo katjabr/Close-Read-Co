@@ -104,3 +104,23 @@ Every Close Read & Co. writing box includes a Bible verse. This reflects who we 
 - Brand colors and tokens: `tokens.css`, `tokens.json`
 - Logos: `logos/`
 - CRC product scope rules: memory — project-closereadco
+
+## Phrase bank (added 12/10/2026)
+
+**Tea slang**
+- The tea: here's the info. Best as an opener. Example: "The tea: the whole 6-12 writing staircase fits on these pages."
+- Spill the tea: asks someone else to share.
+- Clock that tea: notice this truth.
+- "Pour the tea" is not slang. It means making a drink.
+
+**Section headings with a little swagger**
+- The Map Key, The Legend, Read the Map, The Lay of the Land (used on the Roadmap), Find Your Grade.
+
+**Word choices**
+- Say "mode" of writing. In the CCSS, "style" means voice and tone, and "type" feels clinical.
+- Say "writing" when you mean all writing. Narratives and research projects are not essays.
+- "The CCSS" on its own is fine on writing pages.
+
+**Tone**
+- Teachers are exhausted. Keep copy upbeat and engaging, with one light line per piece.
+- Never condescending. Resources are for all teachers, veteran to novice. Skip lines like "shows you how" and "what to teach."
