@@ -144,3 +144,8 @@ Current slang that helps teachers stay in the know and build rapport with studen
 **Tone**
 - Teachers are exhausted. Keep copy upbeat and engaging, with one light line per piece.
 - Never condescending. Resources are for all teachers, veteran to novice. Skip lines like "shows you how" and "what to teach."
+
+**Comment keywords for reels (added 12/12/2026)**
+A random, ridiculous word for viewers to comment. Each one triggers an automatic DM with the freebie link. One word per reel, spelled the same in the caption and on screen. Example: "Comment MEATLOAF and I'll send you the Roadmap. Don't ask. Just do it."
+- Approved: PAPRIKA, TEA, SPICE, PICKLEJUICE, TOEJAM, MILK, PLUNGER, MEATLOAF, BUNION, CROUTON, DRYWALL, MAYO, TUPPERWARE, BOLOGNA, DENTURES, LINT, GRAVY, DOORKNOB, CROCKPOT, CORNDOG, WET SOCK, LARD, BIDET, GIBLETS, MORTGAGE, JBFLETCHER (for the close-reading-mystery reels).
+- Never: GOOCH, SHART, CAULK, URINAL, or anything crude. The test: would Katja say it in front of a principal and laugh? Students, parents and principals see the account too.
