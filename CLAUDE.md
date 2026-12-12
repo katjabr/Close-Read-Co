@@ -22,6 +22,7 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 - **Brooke Wright's AI Workshop Kit is a guide for building boxes.** Katja is a Wright Mode member, and Brooke allows members to copy and repurpose her materials. Anything taken from it must be changed to Katja's brand and voice before it is used: Close Read & Co. (or Katja Brooks LLC) name, colors, fonts and wording. The kit stays in the notes as reference. Brooke's original, unbranded files never go on closereadco.com.
 - **North Star look and model: Emily Glanker, Anti-Social Studies. Quality bar: Three Heads (threeheads.works).** Chomping at the Lit is only a place to pull examples from. Do not model the brand on it.
 - **Every type of writing, grades 6-12.** Say "argumentative," never "argument" or "argument essay." Use CCSS terms.
+- **Writing comes first, but Close Read & Co. is not writing-only (added 12/12/2026).** Writing resources cover every mode of writing, grades 6-12, and are always called "writing resources," never "ELA resources." Katja will add products that aren't writing in the future (for example social studies products). Never call a product off-brand just because it isn't writing. Emily Glanker (Anti-Social Studies) stays the North Star.
 
 ## What lives here
 
