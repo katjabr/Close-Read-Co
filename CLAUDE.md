@@ -1,7 +1,9 @@
-# Close Read & Co. — Claude Instructions
+# Close Read & Co.: Claude Instructions
+
+Shared rules for both of Katja's businesses (who she is, how to work with her, writing rules, brand colors and fonts, git identity) live in Katja's Global Preferences doc. This file holds Close Read & Co. rules only. The brand standards below repeat the shared ones so Claude Code on the Mac has them too.
 
 ## What this repo is
-Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds everything — the site, working documents, AI skills, and product research.
+Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds everything: the site, working documents, AI skills, and product research.
 
 **Local path:** `/Users/tristiepurdie/Close-Read-Co/`
 **GitHub:** katjabr/Close-Read-Co
@@ -58,7 +60,9 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 - Resources are "writing resources," never "ELA resources"
 - Never sound condescending. Never talk to teachers (or anyone) like they don't know what they're doing. Close Read & Co. makes resources for all teachers, veteran to novice. Write so a 20-year veteran feels respected and a first-year teacher feels supported, and neither feels talked down to. Teachers are the experts; resources save them time and support their students. Avoid lines like "shows you how" or "what to teach."
 - No em dashes in copy. Run Stop Slop on all prose.
-- Follow AP style (decided 12/14/2026). After a colon, capitalize the first word when a complete sentence follows ("The tea: Fill in each blank..."); keep it lowercase for a list or fragment ("The tea: four cards, forty clues...").
+- Follow AP style for marketing copy (product pages, emails, pins, social posts) (decided 12/14/2026). After a colon, capitalize the first word when a complete sentence follows ("The tea: Fill in each blank..."); keep it lowercase for a list or fragment ("The tea: four cards, forty clues...").
+- Classroom resources (teacher and student pages) stay MLA-friendly: serial comma, italicized book titles.
+- US English spelling (color, analyze, organize).
 - No red-pen imagery.
 - Katja's brand portraits (added 12/11/2026). Use the illustrations or the realistic portrait. No other photos.
   - `brand/img/katja-portrait-blazer.png` (illustrated, sage blazer): welcome emails, workshop pages and other professional spots.
