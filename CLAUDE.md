@@ -70,7 +70,7 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 - Dates are MM/DD/YYYY, never year-first (added 12/15/2026). File names that start with a date use MM-DD-YYYY (hyphens, because a slash breaks file names), for example `12-15-2026-act-bell-ringers-draft`. The only exception is code that a computer reads, such as an HTML `datetime` attribute or a JSON date field, which must stay YYYY-MM-DD to work.
 - No red-pen imagery.
 - Student pages in every product are print only and completed by hand (updated 12/15/2026). No digital student versions or typing boxes. Teacher-facing slides can be digital.
-- Every product includes a Bible verse on a teacher-facing page, never on a student-facing page (updated 12/15/2026). Katja chooses or approves the verse.
+- Every product includes a Bible verse on a teacher-facing page, never on a student-facing page (updated 12/15/2026). Katja chooses or approves the verse. Use the New Living Translation (NLT), never the King James Version, and print this notice on the credits or terms page: "Scripture quotations are taken from the Holy Bible, New Living Translation, copyright © 1996, 2004, 2015 by Tyndale House Foundation. Used by permission of Tyndale House Publishers, Carol Stream, Illinois 60188. All rights reserved."
 - Katja's brand portraits (added 12/11/2026). Use the illustrations or the realistic portrait. No other photos.
   - `brand/img/katja-portrait-blazer.png` (illustrated, sage blazer): welcome emails, workshop pages and other professional spots.
   - `brand/img/katja-portrait-polo.png` (illustrated, sage polo): newsletter sign-off, social posts, freebie pages.

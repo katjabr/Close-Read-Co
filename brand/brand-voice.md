@@ -91,7 +91,7 @@ Katja ran her classroom as a community. Each year opened with "The War of the Wa
 ---
 
 ## The faith element
-Every Close Read & Co. product includes a Bible verse (updated 12/15/2026). The verse goes on a teacher-facing page, such as the Start Here guide, and never on a student-facing page. This reflects who we are. It is chosen with intention, placed consistently, and not explained away. It is not decorative. It is a statement about the values behind the work.
+Every Close Read & Co. product includes a Bible verse (updated 12/15/2026). The verse goes on a teacher-facing page, such as the Start Here guide, and never on a student-facing page. Use the New Living Translation (NLT), never the King James Version, and print this notice on the credits or terms page: "Scripture quotations are taken from the Holy Bible, New Living Translation, copyright © 1996, 2004, 2015 by Tyndale House Foundation. Used by permission of Tyndale House Publishers, Carol Stream, Illinois 60188. All rights reserved." This reflects who we are. It is chosen with intention, placed consistently, and not explained away. It is not decorative. It is a statement about the values behind the work.
 
 ---
 
