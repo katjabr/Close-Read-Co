@@ -3,7 +3,7 @@
 
 ---
 
-## 2026-12-07 — Site launch
+## 12/07/2026 — Site launch
 
 **Brand approved and locked**
 - Brand board finalized: Paper Cream #FDFAF6, Terracotta #B5573F, Warm Gray #DDDCD4, Deep Sage #56654F, Ink #262525
@@ -15,7 +15,7 @@
 - Stack: pure HTML/CSS/JS, no framework
 - Hosting: Vercel, connected to GitHub repo `katjabr/Close-Read-Co`
 - Domain: closereadco.com
-- Pages live: `index.html`, `about.html`, `free.html`, `posts/2026-12-07-your-students-can-write.html`, `resources/writing-bingo.html`
+- Pages live: `index.html`, `about.html`, `free.html`, `posts/12-07-2026-your-students-can-write.html`, `resources/writing-bingo.html`
 - Google Analytics wired: G-FKT80KP9FQ
 - No-cache headers on HTML via `vercel.json` (fixed CDN version inconsistency)
 
@@ -30,7 +30,7 @@
 - Lives at `/resources/writing-bingo.html`, linked from `/free.html`
 
 **First blog post**
-- "Your students can write" — published at `/posts/2026-12-07-your-students-can-write.html`
+- "Your students can write" — published at `/posts/12-07-2026-your-students-can-write.html`
 - Topic: reclaiming student writing identity before winter break
 
 **Key language rules locked**
@@ -41,7 +41,7 @@
 
 ---
 
-## 2026-12-09 — Repo consolidation + email switch + MailerLite build
+## 12/09/2026 — Repo consolidation + email switch + MailerLite build
 
 **Repo consolidation**
 - All CRC files moved into single repo `katjabr/Close-Read-Co`
@@ -70,14 +70,14 @@
 - Covers tone, language rules, what to avoid, student-page rules
 
 **Freebie: Argumentative and Analytical Writing Scope and Sequence**
-- File written: `2026-12-08-argumentative-analytical-writing-scope-sequence.md`
+- File written: `12-08-2026-argumentative-analytical-writing-scope-sequence.md`
 - Content: grade-by-grade argumentative writing progression, grades 6-12, using the 5Cs framework
 - Grade 6: paragraph-level claim with evidence → Grade 12: timed analytical essay + revision portfolio
 - Needs Canva PDF design before the Roadmap button can link to a real download
 
 ---
 
-## 2026-12-10 — Polish + new pages + infrastructure
+## 12/10/2026 — Polish + new pages + infrastructure
 
 **Wordmark fix**
 - "Co." with period applied consistently across all pages (header wordmark + page titles)
@@ -120,18 +120,18 @@
 | Decision | Date | Notes |
 |----------|------|-------|
 | Launch date: 03/01/2027 | early sessions | Hard target |
-| CRC will be its own LLC | 2026-12-07 | Not a DBA under Katja Brooks LLC |
+| CRC will be its own LLC | 12/07/2026 | Not a DBA under Katja Brooks LLC |
 | Direct sales only, no TpT | early sessions | closereadco.com is the store |
-| Free resources open access (no gate) | 2026-12-07 | Teachers share URLs; remove all barriers pre-launch |
-| Kit → MailerLite | 2026-12-09 | Kit automations are paid; MailerLite includes them free up to 1,000 subscribers |
-| Single opt-in | 2026-12-09 | Building from zero; double opt-in reduces conversion at launch |
+| Free resources open access (no gate) | 12/07/2026 | Teachers share URLs; remove all barriers pre-launch |
+| Kit → MailerLite | 12/09/2026 | Kit automations are paid; MailerLite includes them free up to 1,000 subscribers |
+| Single opt-in | 12/09/2026 | Building from zero; double opt-in reduces conversion at launch |
 | Two business streams | ongoing | CRC writing resources + AI workshop for teachers |
 | North Star: writing resources | ongoing | Chomping at the Lit (Sam) — literary analysis resource shop, 500+ products, $29.99/mo membership |
 | North Star: AI workshop | ongoing | Wright Mode (Brooke Wright) — Reels + AI workshop model; never copy wording or framework names |
 | Format-neutral copy at top level | ongoing | Don't lock shop/marketing language to "boxes" |
-| Bible verse on every Writing Box | 2026-12-08 | Faith element; page 2 placement recommended |
-| 4-layer copyright protection | 2026-12-08 | Automatic + terms of use + US Copyright Office registration + buyer-unique watermarks |
-| Identity generator dual purpose | 2026-12-08 | Student PII protection + buyer copyright traceability |
+| Bible verse on every Writing Box | 12/08/2026 | Faith element; page 2 placement recommended |
+| 4-layer copyright protection | 12/08/2026 | Automatic + terms of use + US Copyright Office registration + buyer-unique watermarks |
+| Identity generator dual purpose | 12/08/2026 | Student PII protection + buyer copyright traceability |
 | Tech stack: Payhip/Stripe/Cloudflare | confirmed | Lemon Squeezy shut down March 2027 — never use it |
 
 ---
@@ -146,7 +146,7 @@
 | closereadco.com/roadmap.html | Live |
 | closereadco.com/shop.html | Early placeholder |
 | closereadco.com/resources/writing-bingo.html | Live |
-| closereadco.com/posts/2026-12-07-your-students-can-write.html | Live |
+| closereadco.com/posts/12-07-2026-your-students-can-write.html | Live |
 
 ---
 

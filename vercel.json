@@ -1,4 +1,11 @@
 {
+  "redirects": [
+    {
+      "source": "/posts/2026-12-07-your-students-can-write.html",
+      "destination": "/posts/12-07-2026-your-students-can-write.html",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/",

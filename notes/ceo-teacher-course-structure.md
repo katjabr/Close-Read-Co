@@ -1,6 +1,6 @@
 # CEO Teacher Course Structure
 *Kayse Morris — full module order (302 lessons, 44 hrs)*
-*Last updated: 2026-12-07*
+*Last updated: 12/07/2026*
 
 ## Current position: ✅ Design Your Website (Module 15)
 ## Next: → Creating Digital Products (Module 16)

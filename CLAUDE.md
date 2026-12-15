@@ -54,8 +54,8 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 | `brand/` | Logos, fonts, colors |
 | `ai-workshop-kit/` | AI Workshop Kit product files and skills |
 | `claude-skills/` | CRC-specific Claude skills (crc-copywriter, slide-lines) |
-| `2026-12-08-argument-analytical-writing-scope-sequence.md` | Lead magnet: Scope and Sequence |
-| `2026-12-08-writing-box-product-research.md` | Product research and strategy |
+| `12-08-2026-argument-analytical-writing-scope-sequence.md` | Lead magnet: Scope and Sequence |
+| `12-08-2026-writing-box-product-research.md` | Product research and strategy |
 
 ## Brand standards (always apply)
 - Brand name: **Close Read & Co.** (always with the period)
@@ -67,6 +67,7 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 - Follow AP style for marketing copy (product pages, emails, pins, social posts) (decided 12/14/2026). After a colon, capitalize the first word when a complete sentence follows ("The tea: Fill in each blank..."); keep it lowercase for a list or fragment ("The tea: four cards, forty clues...").
 - Classroom resources (teacher and student pages) stay MLA-friendly: serial comma, italicized book titles.
 - US English spelling (color, analyze, organize).
+- Dates are MM/DD/YYYY, never year-first (added 12/15/2026). File names that start with a date use MM-DD-YYYY (hyphens, because a slash breaks file names), for example `12-15-2026-act-bell-ringers-draft`. The only exception is code that a computer reads, such as an HTML `datetime` attribute or a JSON date field, which must stay YYYY-MM-DD to work.
 - No red-pen imagery.
 - Katja's brand portraits (added 12/11/2026). Use the illustrations or the realistic portrait. No other photos.
   - `brand/img/katja-portrait-blazer.png` (illustrated, sage blazer): welcome emails, workshop pages and other professional spots.
