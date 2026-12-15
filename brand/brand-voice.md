@@ -77,6 +77,8 @@ Lead with what's real and useful. Start where the teacher already is: overwhelme
 
 **No devices on the student end.** This is not a tech limitation. It is a pedagogical position. Hand-writing builds critical thinking. Students who write by hand engage more deeply with their ideas. This is a brand position, not a product spec.
 
+**Print only for students, in every product (updated 12/15/2026).** Every student page in every Close Read & Co. product is print only and completed by hand: no digital student versions, typing boxes or student devices. Teacher-facing materials, such as projector slides, can be digital.
+
 ---
 
 ## Community (core value, added 12/11/2026)
@@ -89,7 +91,7 @@ Katja ran her classroom as a community. Each year opened with "The War of the Wa
 ---
 
 ## The faith element
-Every Close Read & Co. writing box includes a Bible verse. This reflects who we are. It is chosen with intention, placed consistently, and not explained away. It is not decorative. It is a statement about the values behind the work.
+Every Close Read & Co. product includes a Bible verse (updated 12/15/2026). The verse goes on a teacher-facing page, such as the Start Here guide, and never on a student-facing page. This reflects who we are. It is chosen with intention, placed consistently, and not explained away. It is not decorative. It is a statement about the values behind the work.
 
 ---
 

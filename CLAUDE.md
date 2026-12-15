@@ -69,6 +69,8 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 - US English spelling (color, analyze, organize).
 - Dates are MM/DD/YYYY, never year-first (added 12/15/2026). File names that start with a date use MM-DD-YYYY (hyphens, because a slash breaks file names), for example `12-15-2026-act-bell-ringers-draft`. The only exception is code that a computer reads, such as an HTML `datetime` attribute or a JSON date field, which must stay YYYY-MM-DD to work.
 - No red-pen imagery.
+- Student pages in every product are print only and completed by hand (updated 12/15/2026). No digital student versions or typing boxes. Teacher-facing slides can be digital.
+- Every product includes a Bible verse on a teacher-facing page, never on a student-facing page (updated 12/15/2026). Katja chooses or approves the verse.
 - Katja's brand portraits (added 12/11/2026). Use the illustrations or the realistic portrait. No other photos.
   - `brand/img/katja-portrait-blazer.png` (illustrated, sage blazer): welcome emails, workshop pages and other professional spots.
   - `brand/img/katja-portrait-polo.png` (illustrated, sage polo): newsletter sign-off, social posts, freebie pages.
