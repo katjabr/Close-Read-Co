@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="p:domain_verify" content="e3f5a55a69de37a56ab521ee0b71af90"/>
   <title>Close Read &amp; Co. | Writing resources for grades 6-12</title>
-  <meta name="description" content="Done-for-you writing programs for middle and high school teachers. Built around your students. Launching 2027.">
+  <meta name="description" content="Writing resources for grades 6-12 teachers: every mode of writing, taught step by step on paper. Shop opens 03/01/2027.">
   <link rel="icon" type="image/svg+xml" href="brand/logos/C-favicon-32.svg">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FKT80KP9FQ"></script>
   <script>
@@ -79,13 +79,13 @@
     .wordmark svg { flex-shrink: 0; }
     .wordmark span { color: var(--terracotta); }
 
+    nav { display: flex; flex-wrap: wrap; gap: 12px 28px; }
     nav a {
       font: 600 13px/1 var(--font-body);
       color: var(--sage);
       text-decoration: none;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      margin-left: 28px;
     }
 
     nav a:hover { color: var(--terracotta); }
@@ -364,6 +364,61 @@
       header { flex-direction: column; align-items: flex-start; gap: 12px; }
       footer { flex-direction: column; align-items: flex-start; }
     }
+
+    /* Homepage rebuild 12/15/2026 */
+    .h-wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
+    .h-label { font: 700 12px/16px var(--font-body); letter-spacing: 0.1em; text-transform: uppercase; color: var(--terracotta); margin-bottom: 8px; }
+    .h-h2 { font: 400 36px/44px var(--font-display); margin-bottom: 14px; }
+    .h-hero { text-align: center; padding: 88px 32px 56px; }
+    .h-hero h1 { font: 400 56px/62px var(--font-display); max-width: 860px; margin: 24px auto 20px; }
+    .h-hero h1 em { color: var(--terracotta); }
+    .h-hero > p { font-size: 19px; line-height: 30px; max-width: 680px; margin: 0 auto 32px; }
+    .h-pill { display: inline-block; background: var(--sage); color: var(--white); font: 700 12px/1 var(--font-body); letter-spacing: 0.1em; text-transform: uppercase; padding: 7px 14px; border-radius: 999px; }
+    .h-btns { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+    .h-btn { display: inline-block; font: 700 15px/1 var(--font-body); text-decoration: none; padding: 15px 28px; border-radius: 8px; }
+    .h-btn-primary { background: var(--terracotta); color: var(--white); }
+    .h-btn-primary:hover { background: var(--sage); }
+    .h-btn-outline { border: 2px solid var(--ink); color: var(--ink); padding: 13px 26px; }
+    .h-btn-sage { background: var(--sage); color: var(--white); }
+    .h-btn-sage:hover { background: var(--terracotta); }
+    .h-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; padding-bottom: 80px; }
+    .h-tile { background: var(--white); border: 1px solid var(--warm-gray); border-radius: 8px; padding: 26px; text-decoration: none; color: var(--ink); display: flex; flex-direction: column; gap: 8px; }
+    .h-tile:hover { border-color: var(--terracotta); }
+    .h-tile strong { font: 400 24px/30px var(--font-display); }
+    .h-white { background: var(--white); border-top: 1px solid var(--warm-gray); border-bottom: 1px solid var(--warm-gray); }
+    .h-about { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; padding: 72px 32px; }
+    .h-about img { width: 300px; height: 340px; object-fit: cover; border-radius: 8px; }
+    .h-about div { flex: 1 1 420px; min-width: 0; }
+    .h-about p { max-width: 620px; margin-bottom: 14px; }
+    .h-section { padding: 80px 32px; }
+    .h-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 32px; }
+    .h-posts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; }
+    .h-post { border-top: 3px solid var(--terracotta); padding-top: 20px; }
+    .h-post.h-old { border-top-color: var(--warm-gray); }
+    .h-post time { font-size: 13px; }
+    .h-post h3 { font: 400 23px/30px var(--font-display); margin: 8px 0 10px; }
+    .h-post h3 a { color: var(--ink); text-decoration: none; }
+    .h-post h3 a:hover { color: var(--terracotta); }
+    .h-sage { background: var(--sage); color: var(--white); }
+    .h-modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .h-mode { background: var(--paper); color: var(--ink); border-radius: 8px; padding: 22px; }
+    .h-mode strong { display: block; font: 400 22px/28px var(--font-display); margin-bottom: 4px; }
+    .h-mode span { font-size: 14px; line-height: 22px; }
+    .h-lines { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
+    .h-line { background: var(--white); border: 1px solid var(--warm-gray); border-radius: 8px; padding: 22px; }
+    .h-line h3 { font: 600 17px/24px var(--font-body); margin-bottom: 6px; }
+    .h-line p { font-size: 15px; line-height: 23px; }
+    .h-line small { display: block; margin-top: 10px; font-size: 12px; line-height: 18px; }
+    .h-line.h-later { background: transparent; border-style: dashed; }
+    .h-tags { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 24px; }
+    .h-tags span { background: var(--sage); color: var(--white); font: 700 13px/1 var(--font-body); padding: 8px 14px; border-radius: 999px; }
+    .h-band { background: var(--ink); color: var(--paper); text-align: center; padding: 48px 32px; font: italic 400 28px/38px var(--font-display); }
+    @media (max-width: 600px) {
+      .h-hero h1 { font-size: 38px; line-height: 44px; }
+      .h-h2 { font-size: 30px; line-height: 38px; }
+      .h-about img { width: 100%; height: 320px; }
+      .h-band { font-size: 22px; line-height: 32px; }
+    }
   </style>
   <!-- MailerLite Universal -->
   <script>
@@ -383,79 +438,125 @@
       Close Read <span>&amp;</span> Co.
     </a>
     <nav>
-      <a href="#what">What we build</a>
-      <a href="/free.html">Free resources</a>
-      <a href="/shop.html">Shop</a>
-      <a href="#blog">Blog</a>
+      <a href="#tiles">Start here</a>
+      <a href="#latest">The Close Read</a>
+      <a href="#shop">Shop</a>
+      <a href="/free.html">Free</a>
+      <a href="#workshops">AI workshops</a>
       <a href="/about.html">About</a>
-      <a href="#notify">Get notified</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero">
-      <span class="grade-pill">Grades 6–12</span>
-      <h1>Build the writer<br>before you build the essay.</h1>
-      <p>Done-for-you writing programs that meet your students where they are. Customized to your grade level, your standards, your classroom.</p>
-      <div class="cta-group">
-        <a class="btn-primary" href="#notify">Get launch updates</a>
-        <a class="btn-secondary" href="#what">See what’s coming &rarr;</a>
+    <section class="h-hero">
+      <span class="h-pill">Grades 6-12</span>
+      <h1>Build the writer before you build the <em>essay.</em></h1>
+      <p>Writing resources for grades 6-12 teachers. Students learn to write step by step, from the sentence up, on paper and in your room.</p>
+      <div class="h-btns">
+        <a class="h-btn h-btn-primary" href="#tiles">Start here</a>
+        <a class="h-btn h-btn-outline" href="#shop">Shop writing resources</a>
       </div>
     </section>
 
-    <hr class="divider">
+    <section id="tiles" class="h-wrap h-tiles" aria-label="Where to go">
+      <a class="h-tile" href="#latest"><span class="h-label">Read</span><strong>The Close Read</strong><span>A new post every other Sunday: a Monday warm-up, AI news worth knowing and something fun.</span></a>
+      <a class="h-tile" href="#shop"><span class="h-label">Shop</span><strong>The shop</strong><span>Writing boxes, novel units, bell-ringers, guided notes and more. Doors open 03/01/2027.</span></a>
+      <a class="h-tile" href="/free.html"><span class="h-label">Free</span><strong>Free stuff</strong><span>The Writing Roadmap for your grade, plus classroom freebies you can print today.</span></a>
+      <a class="h-tile" href="#workshops"><span class="h-label">Learn</span><strong>AI workshops</strong><span>For teachers, in person or virtual. Build your own resources with AI.</span></a>
+    </section>
 
-    <section class="section" id="what">
-      <p class="section-label">The Writing Box</p>
-      <h2>A full year of writing instruction, done for you.</h2>
-      <p>You answer four rounds of questions about your students. We produce a complete, year-long writing program with your name on it.</p>
-      <p>Calendar, scripted lessons, mentor texts, student pages, checkpoints, rubrics, feedback codes, and more. Every writing type your grade level needs. No more starting from scratch.</p>
-
-      <div class="card-row">
-        <div class="card">
-          <div class="card-num">01</div>
-          <h3>Scripted lessons</h3>
-          <p>Full-year pacing with day-by-day lesson plans, slides, and teacher notes.</p>
-        </div>
-        <div class="card">
-          <div class="card-num">02</div>
-          <h3>Your standards, your grade</h3>
-          <p>CCSS-aligned with state-specific skins for grades 6–12 writing types.</p>
-        </div>
-        <div class="card">
-          <div class="card-num">03</div>
-          <h3>Student pages included</h3>
-          <p>Mentor texts, rubrics, feedback codes, and sub plans in Google Slides.</p>
+    <section id="about" class="h-white">
+      <div class="h-wrap h-about">
+        <img src="/brand/img/katja-portrait-realistic-600.jpg" alt="Katja Brooks, founder of Close Read &amp; Co." width="300" height="340">
+        <div>
+          <p class="h-label" style="color:#56654F">About Katja</p>
+          <h2 class="h-h2">Hey, I&rsquo;m Katja.</h2>
+          <p>I taught middle school English for nine years. I hold an M.A. in Reading for grades 6-12, and I&rsquo;m a U.S. Air Force veteran.</p>
+          <p>I started Close Read &amp; Co. to give secondary teachers a complete writing system. Students learn step by step, on paper, and the extra work comes off your plate.</p>
+          <a href="/about.html" style="color:#B5573F;font-weight:700">More about me &rarr;</a>
         </div>
       </div>
     </section>
 
-    <div class="band">
-      <p>Writing instruction should feel like teaching, not assembling.</p>
-    </div>
-
-    <hr class="divider">
-
-    <section class="section" id="blog">
-      <p class="section-label">From the blog</p>
-      <h2>For teachers in the trenches</h2>
-      <div class="post-list">
-        <article class="post-teaser">
-          <time class="post-date" datetime="2026-12-20">12/20/2026</time>
+    <section id="latest" class="h-wrap h-section">
+      <div class="h-row">
+        <div><p class="h-label">The latest</p><h2 class="h-h2" style="margin:0">The Close Read</h2></div>
+      </div>
+      <div class="h-posts">
+        <article class="h-post">
+          <time datetime="2026-12-20">12/20/2026</time>
           <h3><a href="/posts/12-20-2026-research-writing-on-paper.html">Research writing on paper: sources, notes and synthesis, step by step</a></h3>
           <p>Four research moves students can write by hand in class, a 15-minute January warm-up, and what Google&rsquo;s AI change means for student research.</p>
         </article>
-        <article class="post-teaser">
-          <time class="post-date" datetime="2026-12-07">December 7, 2026</time>
+        <article class="h-post h-old">
+          <time datetime="2026-12-07">12/07/2026</time>
           <h3><a href="/posts/12-07-2026-your-students-can-write.html">Your students can write. They just haven&rsquo;t been taught how.</a></h3>
-          <p>The student who turned in the AI essay probably could not have written a strong one on their own. Not because they do not care. Because nobody has shown them exactly how writing is built.</p>
+          <p>The student who turned in the AI essay probably couldn&rsquo;t have written a strong one alone. Nobody has taught them how writing is built.</p>
         </article>
       </div>
     </section>
 
+    <section id="shop" class="h-sage">
+      <div class="h-wrap h-section">
+        <p class="h-label" style="color:#FFFFFF">Shop by mode</p>
+        <h2 class="h-h2">Every mode of writing, grades 6-12</h2>
+        <p style="margin-bottom:32px">Pick the writing your students need next. Doors open 03/01/2027, starting with research.</p>
+        <div class="h-modes">
+          <div class="h-mode"><strong>Research</strong><span>Sources, notes, citing and synthesis (W.7-W.8)</span></div>
+          <div class="h-mode"><strong>Narrative</strong><span>Personal narrative, memoir, short story, fable, myth (W.3)</span></div>
+          <div class="h-mode"><strong>Poetry and creative writing</strong><span>Form, sound and voice on the page</span></div>
+          <div class="h-mode"><strong>Informative and explanatory</strong><span>Explanatory essay, how-to, biography, news article (W.2)</span></div>
+          <div class="h-mode"><strong>Literary analysis</strong><span>Theme, character and author&rsquo;s craft (W.9a, RL)</span></div>
+          <div class="h-mode"><strong>Short constructed response</strong><span>Timed writing and test-day answers (W.10)</span></div>
+          <div class="h-mode"><strong>Writing about history</strong><span>Writing in social studies and other subjects (WHST)</span></div>
+          <div class="h-mode"><strong>Argumentative</strong><span>Claim, evidence, reasoning, counterclaim (W.1)</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="h-wrap h-section">
+      <p class="h-label">More from the shop</p>
+      <h2 class="h-h2" style="margin-bottom:32px">Product lines</h2>
+      <div class="h-lines">
+        <div class="h-line"><h3>Writing boxes</h3><p>A full writing system for your grade: lessons, checkpoints, mini-lessons and feedback tools.</p></div>
+        <div class="h-line"><h3>Novel and short story units</h3><p>Reading and writing side by side, with a taught writing move for each reading chunk.</p></div>
+        <div class="h-line"><h3>ACT English bell-ringers</h3><p>Quick daily warm-ups for grades 9-12.</p></div>
+        <div class="h-line"><h3>AP English and AP history</h3><p>Guided notes plus writing for AP courses.</p></div>
+        <div class="h-line"><h3>Full-year guided notes</h3><p>Notes, teaching slides and practice by grade for English and social studies, starting with grade 6.</p></div>
+        <div class="h-line"><h3>Social studies</h3><p>Resources for the history classroom, writing included.</p></div>
+        <div class="h-line"><h3>Sub-day plans that count</h3><p>Work that fits the current unit, so a sub day is still a learning day.</p></div>
+        <div class="h-line"><h3>Classroom games</h3><p>Mode-of-writing BINGO, hexagonal thinking, card games and more.</p></div>
+        <div class="h-line"><h3>Praxis II study guides</h3><p>Study guides for teachers preparing for Praxis II exams, starting with Social Studies 5581.</p><small>Praxis is a registered trademark of ETS. Close Read &amp; Co. is not affiliated with or endorsed by ETS.</small></div>
+        <div class="h-line h-later"><h3>Tutoring</h3><p>Coming later.</p></div>
+      </div>
+    </section>
+
+    <section id="workshops" class="h-white">
+      <div class="h-wrap h-section" style="display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between">
+        <div style="flex:1 1 520px;min-width:0">
+          <p class="h-label" style="color:#56654F">AI workshops for teachers</p>
+          <h2 class="h-h2">Build your own resources</h2>
+          <p style="max-width:620px">Hands-on sessions where you build a resource with AI, start to finish, for your grade and your students. You leave with something you made for your own classroom. You stay in charge; AI does the heavy lifting.</p>
+          <div class="h-tags"><span>In person</span><span>Virtual</span></div>
+        </div>
+        <a class="h-btn h-btn-sage" href="mailto:hello@closereadco.com?subject=AI%20workshop%20dates">Get workshop dates</a>
+      </div>
+    </section>
+
+    <div class="h-band">Writing instruction should feel like teaching, not assembling.</div>
+
+    <section class="h-wrap h-section" style="display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
+      <div style="flex:1 1 440px;min-width:0">
+        <p class="h-label">Free for you</p>
+        <h2 class="h-h2">Get the Writing Roadmap for your grade</h2>
+        <p>Each mode of writing your grade covers, mapped across the year. Plus first dibs on each new freebie.</p>
+      </div>
+      <a class="h-btn h-btn-primary" href="/free.html">Get the Roadmap</a>
+    </section>
+
     <section class="notify" id="notify">
-      <h2>Launching March 2027.</h2>
-      <p>Be the first to know when the Writing Box is ready. One email when the doors open.</p>
+      <h2>Launching 03/01/2027.</h2>
+      <p>Be the first to know when the shop opens. One email when the doors open.</p>
 
       <div class="ml-embedded" data-form="rvKYWq"></div>
     </section>
