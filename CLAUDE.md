@@ -51,6 +51,20 @@ Close Read & Co. is a separate brand from Katja Brooks LLC. This repo holds ever
 - **State crosswalk page in every writing box (decided 12/15/2026).** Builds still follow CCSS. Every writing box adds one teacher-facing page that maps its lessons to Texas TEKS and STAAR, Florida B.E.S.T., Virginia SOL, Georgia GSE, New York and California. Texas comes first on that page because sellers make far more Texas writing resources than any other state's, a sign that Texas teachers buy the most. No separate state editions for now. Build each page from the Standards Crosswalk sheet.
 - **Mr. Lochamy's IB English 11 site (added 12/15/2026).** Reference resource: https://sites.google.com/a/hoover.k12.al.us/lochamy-ib-11-english/ (a veteran public high school teacher's class site, Hoover, AL). Study it for how a working grades 11-12 teacher runs a writing-heavy class: the "ACT Now!" bell-ringers (Word of the Day plus an ACT-style Question of the Day), "The List" (class expectations, an AI-use rule, file naming, late work), class culture systems (Not Too Shabby jar, Riddle of the Month, Class Warfare, an anonymous "Do Tell" form), the Documents and Resources page (writing workshop, essay-mark key, presentation resources), the lesson plans and the required texts list. His "Michael Jackson Method" for tests is a mnemonic whose six steps spell BEAT IT (Believe, Eliminate, Apply, Time, Inspect, Treat it like a game). Use the site as research only: never copy his wording, document names, mnemonics or layouts, never use his students' names, and never use song titles or celebrity names in a product. Many of his outside links are old, so check any link before relying on it.
 
+## Novel units (decided 12/16/2026)
+These rules apply to every novel unit and novel companion, starting with The Outsiders and Refugee.
+- **Read the unit's brief first.** Each unit has a Mona brief in its own folder in the Close Read & Co. Drive, named `MM-DD-YYYY-[unit]-unit-mona-brief`. Read it before working on that unit. Briefs stay in Drive, never in this repo.
+- **Quotes from the novel are allowed.** Keep each one to a sentence or less, cite the chapter or page, and use it for analysis. Never reprint whole passages. Commercial novel units on the market quote short lines the same way.
+- **Classroom terms follow the Core Knowledge (CKLA) curriculum,** with these exceptions:
+  - Optional student work is "Extension." Never "Challenge," "Enrichment" or "Go Further."
+  - Teacher pages use "Objectives" (never "Primary Focus Objectives"), "Advance Preparation," "Note to Teacher" and "Support."
+  - Objectives start "Students will be able to," with CCSS codes in parentheses.
+  - Use each standard's exact wording, for example "textual evidence," never "text evidence."
+- **Differentiation.** New units use one student page per activity, for everyone, with an Extension box at the bottom. No tier labels on student pages. Scaffolds go in the teacher page's Support section. The Outsiders unit keeps its two page versions, labeled Core and Extension.
+- **Hexagonal thinking is a two-round nexus lesson.** Every edge where two hexagons touch is a "nexus," and students write a nexus statement for each link. Round 1 comes midway through the novel; Round 2 comes at the end and adds new hexes without reprinting Round 1. Hexes mix characters, symbols, themes and quotes. No event hexes: students bring events into their statements. Print hexes on cardstock, and design them to cut cleanly with a paper cutter.
+- **Thesis bridge.** A unit's strongest student connections lead into its essay, with one frame for each essay mode the unit offers. Narrative frames say "central idea," never "thesis."
+- **Content care.** Add content notes before heavy chapters, with counselor and crisis-line guidance. Never assign work that asks a student to share a personal or family story they may not want to tell (for example, a migration story). When a unit connects a novel to today, present facts and several perspectives, and take no political position.
+
 ## What lives here
 
 | Folder / File | What it is |
