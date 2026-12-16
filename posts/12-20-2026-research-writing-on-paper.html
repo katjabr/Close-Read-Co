@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research writing on paper: sources, notes and synthesis, step by step | Close Read &amp; Co.</title>
+  <meta name="description" content="Four research moves students can write by hand in class, a 15-minute January warm-up, and what Google's AI change means for student research.">
+  <link rel="icon" type="image/svg+xml" href="/brand/logos/C-favicon-32.svg">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FKT80KP9FQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FKT80KP9FQ');
+  </script>
+  <style>
+    @font-face {
+      font-family: 'Fraunces';
+      font-style: italic;
+      font-weight: 400 600;
+      font-display: swap;
+      src: url(/brand/fonts/fraunces-italic-latin.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'Fraunces';
+      font-style: normal;
+      font-weight: 400 600;
+      font-display: swap;
+      src: url(/brand/fonts/fraunces-normal-latin.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: 'Work Sans';
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: swap;
+      src: url(/brand/fonts/work-sans-latin.woff2) format('woff2');
+    }
+
+    :root {
+      --paper: #FDFAF6;
+      --white: #FFFFFF;
+      --ink: #262525;
+      --terracotta: #B5573F;
+      --sage: #56654F;
+      --warm-gray: #DDDCD4;
+      --font-display: "Fraunces", Georgia, serif;
+      --font-body: "Work Sans", Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font: 400 16px/26px var(--font-body);
+      min-height: 100vh;
+    }
+
+    header {
+      border-bottom: 1px solid var(--warm-gray);
+      padding: 20px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .wordmark {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font: 600 22px/1 var(--font-display);
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .wordmark svg { flex-shrink: 0; }
+    .wordmark span { color: var(--terracotta); }
+
+    nav a {
+      font: 600 13px/1 var(--font-body);
+      color: var(--ink);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-left: 28px;
+      opacity: 0.6;
+    }
+
+    nav a:hover { opacity: 1; color: var(--terracotta); }
+
+    .post-wrap {
+      max-width: 680px;
+      margin: 72px auto 96px;
+      padding: 0 32px;
+    }
+
+    .back-link {
+      display: inline-block;
+      font: 600 13px/1 var(--font-body);
+      color: var(--ink);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      opacity: 0.45;
+      margin-bottom: 48px;
+    }
+
+    .back-link:hover { opacity: 1; color: var(--terracotta); }
+
+    .post-meta {
+      font: 400 13px/1 var(--font-body);
+      color: var(--ink);
+      opacity: 0.45;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 20px;
+    }
+
+    .post-title {
+      font: 400 42px/50px var(--font-display);
+      color: var(--ink);
+      margin-bottom: 48px;
+      max-width: 580px;
+    }
+
+    .post-body p {
+      font: 400 18px/30px var(--font-body);
+      color: var(--ink);
+      margin-bottom: 24px;
+    }
+
+    .post-body p:last-child { margin-bottom: 0; }
+
+    .post-sig {
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--warm-gray);
+    }
+
+    .post-sig p {
+      font: 400 16px/26px var(--font-body) !important;
+      color: var(--ink);
+      opacity: 0.6;
+      margin-bottom: 0 !important;
+    }
+
+    .post-cta {
+      margin-top: 56px;
+      padding: 36px;
+      background: var(--white);
+      border: 1px solid var(--warm-gray);
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .post-cta p {
+      font: 400 18px/28px var(--font-display);
+      color: var(--ink);
+      margin-bottom: 20px !important;
+    }
+
+    .btn-primary {
+      background: var(--terracotta);
+      color: var(--white);
+      font: 600 15px/1 var(--font-body);
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 6px;
+      display: inline-block;
+      transition: background 0.15s;
+    }
+
+    .btn-primary:hover { background: var(--sage); }
+
+    footer {
+      border-top: 1px solid var(--warm-gray);
+      padding: 28px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    footer p, footer a {
+      font: 400 13px/1 var(--font-body);
+      color: var(--ink);
+      opacity: 0.45;
+      text-decoration: none;
+    }
+
+    footer a:hover { opacity: 0.9; }
+
+    @media (max-width: 600px) {
+      .post-title { font-size: 30px; line-height: 38px; }
+      header { flex-direction: column; align-items: flex-start; gap: 12px; }
+      footer { flex-direction: column; align-items: flex-start; }
+    }
+
+    .post-body h2 { font: 400 28px/36px var(--font-display); color: var(--ink); margin: 48px 0 16px; }
+    .post-body ol { margin: 0 0 24px 24px; }
+    .post-body li { font: 400 18px/30px var(--font-body); margin-bottom: 12px; }
+    .post-body a { color: var(--terracotta); }
+    .post-sources { margin-top: 40px; font: 400 14px/22px var(--font-body); opacity: 0.75; }
+    .post-sources ul { margin: 8px 0 0 20px; }
+    .post-verse { margin-top: 48px; text-align: center; font: italic 400 20px/30px var(--font-display); }
+    .post-verse a { display: block; margin-top: 8px; font: 600 14px/1 var(--font-body); font-style: normal; color: var(--terracotta); }
+    .post-notice { margin-top: 24px; text-align: center; font: 400 12px/18px var(--font-body); opacity: 0.6; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a class="wordmark" href="/">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M0.64 16.32C0.64 12.79 3.34 10.21 7.04 10.21C10.74 10.21 13.44 12.79 13.44 16.32C13.44 19.7 10.57 22.43 7.04 22.43C3.51 22.43 0.64 19.7 0.64 16.32ZM18.56 16.32C18.56 12.79 21.26 10.21 24.96 10.21C28.66 10.21 31.36 12.79 31.36 16.32C31.36 19.7 28.49 22.43 24.96 22.43C21.43 22.43 18.56 19.7 18.56 16.32Z" fill="none" stroke="#262525" stroke-width="1.98"/><path d="M12.41 12.99C13.99 10.19 18.01 10.19 19.59 12.99" fill="none" stroke="#262525" stroke-width="1.98" stroke-linecap="round"/><path d="M1.39 13.39h-2.18M30.61 13.39h2.18" fill="none" stroke="#262525" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Close Read <span>&amp;</span> Co.
+    </a>
+    <nav>
+      <a href="/#what">What we build</a>
+      <a href="/free.html">Free resources</a>
+      <a href="/shop.html">Shop</a>
+      <a href="/#notify">Get notified</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="post-wrap">
+      <a class="back-link" href="/">&larr; Home</a>
+
+      <p class="post-meta">The Close Read &middot; <time datetime="2026-12-20">12/20/2026</time></p>
+      <h1 class="post-title">Research writing on paper: sources, notes and synthesis, step by step</h1>
+
+      <div class="post-body">
+        <p>Hey, Close Readers.</p>
+        <p>One more week until break. You can survive five days, even the fire drill somebody scheduled for Friday.</p>
+
+        <h2>The tea</h2>
+        <p>Research papers land in Q3 and Q4 in a lot of district plans. Washoe County, Nev., closes out each high school grade with a research report, and Cobb County, Ga., gives eighth graders a full research paper unit.</p>
+        <p>Students get a topic and a due date, and the real work happens at home. At home, a chatbot can write the whole paper in under a minute.</p>
+
+        <h2>Research on paper, step by step</h2>
+        <p>Teach four moves, one at a time. Students write each one by hand, in class.</p>
+        <ol>
+          <li><strong>Ask a question worth answering.</strong> &ldquo;Dolphins&rdquo; is a topic. &ldquo;How do dolphins sleep without drowning?&rdquo; gives students something to hunt for.</li>
+          <li><strong>Take notes in your own words.</strong> Students read a chunk, flip the page over and write what they remember. If they need to peek, they don&rsquo;t own it yet.</li>
+          <li><strong>Connect two sources.</strong> Students write one sentence on where the sources agree and one on where they split.</li>
+          <li><strong>Write one paragraph of synthesis.</strong> The claim, what source A says, what source B adds and what it all means.</li>
+        </ol>
+        <p>Writing about sources builds reading too. Graham and Hebert&rsquo;s 2010 Carnegie report, <em>Writing to Read</em>, found that writing about a text beat reading it, rereading it or discussing it.</p>
+
+        <h2>Try it in January</h2>
+        <p><strong>The Flip-and-Tell.</strong> Hand out one short article. Give students two minutes to read, then have them flip it face down. They get three minutes to write what they learned, no peeking. Then they flip it back and circle one thing they missed.</p>
+        <p>It takes 15 minutes and zero prep, and you&rsquo;ll see who&rsquo;s reading and who&rsquo;s copying.</p>
+
+        <h2>AI in the news: No AI, no Google</h2>
+        <p>On 11/03/2026, Google said its AI tools and Search will be off for school-managed K-12 student accounts starting in early 2027, unless school administrators turn them on. The catch: Schools can&rsquo;t turn on Search without its built-in AI features. A district that wants AI-free classrooms has to give up Google Search.</p>
+        <p>On 12/10/2026, more than 50 education groups, including superintendents, teachers unions and parent groups, sent Google a letter asking it to let districts turn off AI Overviews in Search.</p>
+        <p>For research writing, that summary box sits between your students and the sources. That makes teaching notes and synthesis on paper more important.</p>
+        <p>Want help deciding what AI looks like in your classroom? My AI workshops for teachers come in person or virtual. <a href="mailto:hello@closereadco.com?subject=AI%20workshop%20dates">Get workshop dates</a>.</p>
+
+        <h2>A word for the week</h2>
+        <p>You made it to December, and that counts for something. For a good watch over break, try BibleProject&rsquo;s short video on Proverbs. In about eight minutes, it walks through a book of short, clever sayings about how to live wisely. <a href="https://bibleproject.com/explore/video/proverbs/" target="_blank" rel="noopener">Watch it here</a>.</p>
+
+        <h2>One warm ask</h2>
+        <p>Grab the free Writing Roadmap for your grade. It maps each mode of writing across the year, research included.</p>
+        <p><a class="btn-primary" href="/free.html" style="color:#FFFFFF">Get the Roadmap</a></p>
+
+        <p>See you on 01/03/2027.</p>
+
+        <div class="post-sig">
+          <p>Katja Brooks, M.A. in Reading, Grades 6-12 | U.S. Air Force Veteran</p>
+        </div>
+
+        <div class="post-sources">
+          <strong>Sources</strong>
+          <ul>
+            <li><a href="https://www.washoeschools.net/cms/lib/NV01912265/Centricity/domain/253/ela%207-12/HS%20ELA%20Framework%20SY%202425.pdf" target="_blank" rel="noopener">Washoe County School District, High School ELA Curriculum Framework (2024)</a></li>
+            <li><a href="https://media.cobbk12.org/media/WWWCobb/medialib/grade-08-ela-framework-25-26.87477c114210.pdf" target="_blank" rel="noopener">Cobb County School District, Grade 8 ELA Teaching and Learning Framework (2025-26)</a></li>
+            <li>Graham, S., and Hebert, M., <em>Writing to Read</em>, Carnegie Corporation of New York (2010)</li>
+            <li><a href="https://techcrunch.com/2026/11/03/google-will-let-schools-disable-its-ai-tools-but-not-without-sacrificing-search/" target="_blank" rel="noopener">TechCrunch (11/03/2026)</a></li>
+            <li><a href="https://www.chalkbeat.org/2026/12/10/education-groups-ask-google-to-let-schools-disable-ai-overviews/" target="_blank" rel="noopener">Chalkbeat (12/10/2026)</a></li>
+            <li><a href="https://michiganadvance.com/2026/12/12/no-ai-no-search-googles-announcement-gives-school-districts-a-tough-choice/" target="_blank" rel="noopener">The Conversation, via Michigan Advance (12/12/2026)</a></li>
+          </ul>
+        </div>
+
+        <div class="post-verse">
+          &ldquo;Intelligent people are always ready to learn. Their ears are open for knowledge.&rdquo;
+          <a href="https://www.bible.com/bible/116/PRO.18.15.NLT" target="_blank" rel="noopener">Proverbs 18:15 (NLT)</a>
+        </div>
+        <p class="post-notice">Scripture quotations are taken from the Holy Bible, New Living Translation, copyright &copy; 1996, 2004, 2015 by Tyndale House Foundation. Used by permission of Tyndale House Publishers, Carol Stream, Illinois 60188. All rights reserved.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Close Read &amp; Co.</p>
+    <a href="mailto:hello@closereadco.com">hello@closereadco.com</a>
+    <div class="social" style="display:flex;flex-wrap:wrap;gap:16px">
+      <a href="https://www.instagram.com/closereadco/" target="_blank" rel="noopener me">Instagram</a>
+      <a href="https://www.tiktok.com/@closereadco" target="_blank" rel="noopener me">TikTok</a>
+      <a href="https://www.pinterest.com/CloseReadandCo/" target="_blank" rel="noopener me">Pinterest</a>
+      <a href="https://www.youtube.com/channel/UCDH2VnAaQOGXdety_RaVG7Q" target="_blank" rel="noopener me">YouTube</a>
+      <a href="https://www.facebook.com/CloseReadandCo" target="_blank" rel="noopener me">Facebook</a>
+    </div>
+  </footer>
+
+</body>
+</html>
