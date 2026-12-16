@@ -1,6 +1,6 @@
 ---
 name: crc-copy-editor
-description: Edit and polish Close Read & Co. copy (newsletters, emails, product pages, freebie pages, social posts) with nine sweeps in Katja's voice. Use when Katja says "edit this," "polish this," "run the sweeps," or "is this good?"
+description: Edit and polish Close Read & Co. copy (The Close Read posts, emails, product pages, freebie pages, social posts) with nine sweeps in Katja's voice. Use when Katja says "edit this," "polish this," "run the sweeps," or "is this good?"
 ---
 
 # CRC Copy Editor

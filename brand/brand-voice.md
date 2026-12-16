@@ -85,7 +85,7 @@ Lead with what's real and useful. Start where the teacher already is: overwhelme
 Katja ran her classroom as a community. Each year opened with "The War of the Wall" by Toni Cade Bambara and a community-building project: every student colored a patch, and Katja had the patches sewn into one class quilt (or made into a collage). Close Read & Co. carries that same spirit, so community should be seen and heard in everything we make.
 
 - **In the classroom:** every writing box includes at least one piece the whole class builds together, so students write for each other, not only for the teacher.
-- **In the newsletter:** teachers are part of the conversation. Invite replies, and share what readers send (with permission) in a "From your fellow teachers" spot.
+- **The Close Read:** teachers are part of the conversation. Invite them to reply by email at hello@closereadco.com, and share what readers send (with permission) in a "From your fellow teachers" spot.
 - **In the voice:** "we" and "our classrooms" over "you should." Teachers are peers in the room, never an audience being lectured.
 
 ---
@@ -125,7 +125,7 @@ Every Close Read & Co. product includes a Bible verse (updated 12/15/2026). The 
 - "Pour the tea" is not slang. It means making a drink.
 
 **Student slang (from Katja's high school students, 12/11/2026)**
-Current slang that helps teachers stay in the know and build rapport with students. Use on student-facing pages, in examples and as an occasional newsletter wink. Meanings are the students' own. Use sparingly, and never to mock students.
+Current slang that helps teachers stay in the know and build rapport with students. Use on student-facing pages, in examples and as an occasional wink on The Close Read. Meanings are the students' own. Use sparingly, and never to mock students.
 - I'm irra: I'm about to get mad.
 - On the bros: I promise, I swear. Students use it like "on gosh" so they don't take God's name in vain.
 - Period: end of discussion, I mean it. Example: "She's the best teacher, period."
