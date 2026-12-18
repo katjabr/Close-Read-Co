@@ -65,6 +65,10 @@ These rules apply to every novel unit and novel companion, starting with The Out
 - **Thesis bridge.** A unit's strongest student connections lead into its essay, with one frame for each essay mode the unit offers. Narrative frames say "central idea," never "thesis."
 - **Content care.** Add content notes before heavy chapters, with counselor and crisis-line guidance. Never assign work that asks a student to share a personal or family story they may not want to tell (for example, a migration story). When a unit connects a novel to today, present facts and several perspectives, and take no political position.
 
+## AI staff
+One team of staff skills serves both businesses. Manager Mona (crc-manager-mona) runs the workflow and asks which business the work is for.
+- Fact Checker Faye (fact-checker-faye) checks facts for both businesses: Wren's text before Quality Quinn, and all marketing copy before Katja approves it.
+
 ## What lives here
 
 | Folder / File | What it is |
